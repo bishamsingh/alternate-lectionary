@@ -8,3 +8,5 @@
 **RCL check:** Exodus 32 is in RCL (Year A Proper 23 and Year C). Significant overlap. Flag for possible replacement or note as reinforcing.
 
 **Study angle:** Moses intercedes and offers himself. How does this foreshadow Christ, and what does God’s response reveal about his character?
+
+**BibleGateway:** http://www.biblegateway.com/passage/?search=Exodus%2032:1-35;%201%20Corinthians%2010:1-13;%20John%202:13-22
