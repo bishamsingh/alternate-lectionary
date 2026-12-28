@@ -8,3 +8,5 @@
 **RCL check:** Genesis 42 absent. 2 Corinthians 7 not standard Sunday reading. Luke 18:9-14 is in RCL Year C. Swap to Matthew 18:21-35 (unforgiving servant) if needed.
 
 **Study angle:** Joseph weeps privately while testing them. What does this reveal about justice, mercy, and the cost of true reconciliation?
+
+**BibleGateway:** http://www.biblegateway.com/passage/?search=Genesis%2042:1-38;%202%20Corinthians%207:8-11;%20Luke%2015:11-32
