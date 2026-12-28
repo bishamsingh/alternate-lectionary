@@ -8,3 +8,5 @@
 **RCL check:** Judges 19 entirely absent — one of the most omitted and difficult texts. Romans 1 is used. Note the graphic nature for group discussion.
 
 **Study angle:** This is among the hardest chapters in Scripture. How does the text function as a warning, and what does the subsequent civil war in chapters 20-21 reveal?
+
+**BibleGateway:** http://www.biblegateway.com/passage/?search=Judges%2019:1-30;%20Romans%201:18-32;%20Matthew%2024:9-14
