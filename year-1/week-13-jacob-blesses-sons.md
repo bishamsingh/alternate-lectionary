@@ -8,3 +8,5 @@
 **RCL check:** Genesis 49 absent. Note partial overlap on Hebrews 11 and Luke 2. Alternative Gospel: Matthew 23:37-39 or another blessing theme.
 
 **Study angle:** Judah receives the royal blessing, Joseph the fruitful one. How do these words shape Israel’s later history and point forward?
+
+**BibleGateway:** http://www.biblegateway.com/passage/?search=Genesis%2049:1-28;%20Hebrews%2011:17-22;%20Luke%202:25-38
