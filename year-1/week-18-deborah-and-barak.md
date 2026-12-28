@@ -8,3 +8,5 @@
 **RCL check:** Judges 4 is the one Judges passage in the RCL (Year A Proper 28). Overlap flagged — this is the included one. Note or expand to include Song of Deborah in chapter 5.
 
 **Study angle:** Jael finishes what Barak would not. What does the text’s portrayal of Deborah, Barak, and Jael teach about courage and calling?
+
+**BibleGateway:** http://www.biblegateway.com/passage/?search=Judges%204:1-24;%20Romans%2016:1-7;%20Luke%208:1-3
