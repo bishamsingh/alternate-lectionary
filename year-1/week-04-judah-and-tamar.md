@@ -8,3 +8,5 @@
 **RCL check:** Genesis 38 absent. 1 Timothy absent from RCL Sundays. Matthew 1:1-17 omitted. Clean.
 
 **Study angle:** Tamar is the only woman in Genesis who out-argues a patriarch using his own property as evidence. Why is this story placed between Joseph's sale and his rise?
+
+**BibleGateway:** http://www.biblegateway.com/passage/?search=Genesis%2038:1-30;%201%20Timothy%201:15-16;%20Matthew%201:1-6
