@@ -8,3 +8,5 @@
 **RCL check:** Genesis 41 absent. Flag Philippians 2 and Magnificat for possible alternative pairings if strict zero-overlap desired.
 
 **Study angle:** Joseph names his sons Manasseh and Ephraim, acknowledging both forgetting of hardship and fruitfulness. How does this shape our view of God’s redemptive timing?
+
+**BibleGateway:** http://www.biblegateway.com/passage/?search=Genesis%2041:1-45;%20Philippians%202:5-11;%20Luke%201:46-55
