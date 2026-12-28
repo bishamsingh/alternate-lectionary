@@ -8,3 +8,5 @@
 **RCL check:** Genesis 45 is in RCL (Year A Proper 15 and Year C Epiphany). Overlap flagged — this is one of the few major Joseph sections included. Consider expanding to 45:1-28 for fuller context or note as valuable overlap.
 
 **Study angle:** Joseph’s declaration that God sent him ahead. How does this shape a theology of providence amid suffering?
+
+**BibleGateway:** http://www.biblegateway.com/passage/?search=Genesis%2045:1-28;%20Romans%208:28-39;%20Luke%202:25-35
