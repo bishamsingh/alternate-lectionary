@@ -8,3 +8,5 @@
 **RCL check:** Judges 6-7 absent. 2 Corinthians 12 not standard Sunday. Matthew 14 used. Flag Gospel.
 
 **Study angle:** Gideon asks for signs yet is called a mighty warrior. How does God meet fear without despising it?
+
+**BibleGateway:** http://www.biblegateway.com/passage/?search=Judges%206:11-40;%20Judges%207:1-22;%202%20Corinthians%2012:7-10;%20Matthew%2014:22-33
