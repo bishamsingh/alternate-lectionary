@@ -8,3 +8,5 @@
 **RCL check:** Genesis 11 absent. James 3 absent from RCL Sundays. Matthew 12 entirely omitted. Clean.
 
 **Study angle:** Is Pentecost the reversal of Babel, or its fulfillment? Does unity require one language or one Spirit?
+
+**BibleGateway:** http://www.biblegateway.com/passage/?search=Genesis%2011:1-9;%20James%203:1-12;%20Matthew%2012:22-32
