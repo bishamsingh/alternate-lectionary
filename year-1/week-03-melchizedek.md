@@ -8,3 +8,5 @@
 **RCL check:** Genesis 14 absent. Hebrews 7 not read on RCL Sundays (Hebrews 1-5, 10-13 only). Matthew 8 entirely omitted. Clean.
 
 **Study angle:** Abraham tithes to a priest who is not in his line. What does that say about where blessing originates?
+
+**BibleGateway:** http://www.biblegateway.com/passage/?search=Genesis%2014:17-24;%20Hebrews%207:1-17;%20Matthew%208:5-13
