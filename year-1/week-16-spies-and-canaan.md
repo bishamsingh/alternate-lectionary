@@ -8,3 +8,5 @@
 **RCL check:** Numbers 13-14 largely absent from RCL Sundays. Hebrews 3 not standard. Clean.
 
 **Study angle:** Caleb and Joshua stand alone. What does the people’s refusal and the forty years of wandering teach about the consequences of unbelief?
+
+**BibleGateway:** http://www.biblegateway.com/passage/?search=Numbers%2013:1-33;%20Numbers%2014:1-10;%20Hebrews%203:7-19;%20Matthew%2013:54-58
