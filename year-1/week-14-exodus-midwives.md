@@ -8,3 +8,5 @@
 **RCL check:** Exodus 1:8-2:10 is in RCL Year A Proper 16. Overlap flagged — this is one of the included Exodus passages. Note as valuable or expand context.
 
 **Study angle:** Shiphrah and Puah fear God and lie to Pharaoh. What does this teach about authority, conscience, and the protection of the vulnerable?
+
+**BibleGateway:** http://www.biblegateway.com/passage/?search=Exodus%201:8-22;%20Acts%205:27-32;%20Matthew%202:13-23
