@@ -8,3 +8,5 @@
 **RCL check:** Judges 3 entirely absent (only Judges 4 appears). 1 Corinthians 1 used at Epiphany. Clean for OT.
 
 **Study angle:** Ehud’s left-handedness is noted. How does God repeatedly choose unlikely agents in the period of the judges?
+
+**BibleGateway:** http://www.biblegateway.com/passage/?search=Judges%203:12-30;%201%20Corinthians%201:26-31;%20Luke%201:46-55
