@@ -1,17 +1,18 @@
 # alternate-lectionary
-An alternate three-year lectionary cycle covering Bible passages omitted from the Revised Common Lectionary, with thematic pairing of Old Testament, Epistle, and Gospel readings.
+An alternate lectionary cycle covering Bible passages omitted or lightly treated in the Revised Common Lectionary, with thematic pairing of Old Testament, Epistle, and Gospel readings.
 
 ## Structure
-Each week is a markdown file in `year-1/`, `year-2/`, or `year-3/` with:
+Each week is a markdown file in `year-1/` (and future years) with:
 - Theme
 - Old Testament reading
 - Epistle reading
 - Gospel reading
 - RCL check (overlap notes)
 - Study angle
+- BibleGateway link to all three readings
 
-## Year 1 Progress
-Weeks 01–26 have been drafted, focusing on Genesis (Cain through Joseph), selected Exodus/Numbers, and Judges (Ehud through the closing chaos), plus Ruth and Hannah.
+## Year 1
+Complete: Weeks 01–52. Covers Genesis through the historical books (Samuel–Kings, Chronicles), selected wisdom literature (Job, Ecclesiastes, Song of Songs, Esther), and the return from exile (Ezra/Nehemiah), plus major stories from Judges and Daniel.
 
 Overlap notes are included in each file. Final verse-level validation against both RCL tracks is still recommended before group use.
 
