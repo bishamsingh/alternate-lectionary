@@ -8,8 +8,10 @@ Checks, for every week file in year-1/, year-2/, year-3/ (whichever exist):
      New Testament book, including Acts and Revelation, is allowed. The old "Epistle" label fails.
   3. An Apocrypha reading, if present, comes from an apocryphal/deuterocanonical book and is
      placed after the Gospel.
-  4. The BibleGateway link is https, uses version=NRSVUE, and lists exactly the passages on the
-     reading lines, in order (all four when there is an Apocrypha reading).
+  4. The "Read on BibleGateway (NIV)" link is https, uses version=NIV, and lists exactly the
+     Old Testament, New Testament and Gospel readings, in order. A week with an Apocrypha
+     reading also has an "Apocrypha on BibleGateway (NRSVUE)" link containing only that reading;
+     other weeks do not. Each reading is separated by blank lines so it renders on its own.
   5. No reading overlaps the Revised Common Lectionary (scripts/rcl_readings.json, from the
      Vanderbilt Sunday/Special Days citation index, Years A, B and C, including its Wisdom,
      Sirach and Baruch readings), unless the week's "RCL check" line flags it with the word
@@ -52,7 +54,7 @@ NT_BOOKS = GOSPELS | {"Acts", "Romans", "1 Corinthians", "2 Corinthians", "Galat
 APO_BOOKS = {"1 Esdras", "2 Esdras", "Tobit", "Judith", "Esther (Greek)", "Wisdom of Solomon", "Sirach",
     "Baruch", "Letter of Jeremiah", "Prayer of Azariah", "Susanna", "Bel and the Dragon",
     "Prayer of Manasseh", "1 Maccabees", "2 Maccabees", "3 Maccabees", "4 Maccabees", "Psalm 151"}
-LINK_VERSION = "NRSVUE"
+LINK_LABELS = {"NIV": "Read on BibleGateway (NIV)", "NRSVUE": "Apocrypha on BibleGateway (NRSVUE)"}
 REF = re.compile(r"^(?:(\d)\s+)?([A-Za-z][A-Za-z ]*?(?:\s*\(Greek\))?)\s+(\d+):(\d+)(?:\s*[-–]\s*(?:(\d+):)?(\d+))?$")
 CONT = re.compile(r"^(\d+):(\d+)(?:\s*[-–]\s*(?:(\d+):)?(\d+))?$")
 
@@ -196,7 +198,7 @@ def main():
         found = {}
         rcl_line = None
         study = None
-        link = None
+        links = {"NIV": [], "NRSVUE": []}
         for i, line in enumerate(lines, 1):
             for slot in SLOTS:
                 if line.startswith(f"**{slot}:**"):
@@ -207,8 +209,15 @@ def main():
                 rcl_line = line.split(":**", 1)[1].strip()
             if line.startswith("**Study angle:**"):
                 study = line.split(":**", 1)[1].strip()
-            if line.startswith("**BibleGateway:**"):
-                link = (i, line.split(":**", 1)[1].strip())
+            found_link = False
+            for ver, label in LINK_LABELS.items():
+                m = re.fullmatch(r"\[" + re.escape(label) + r"\]\((\S+)\)", line.strip())
+                if m:
+                    links[ver].append((i, m.group(1)))
+                    found_link = True
+            if not found_link and ("biblegateway.com" in line.lower() or line.startswith("**BibleGateway:**")):
+                problems.append(f"{rel}:{i}: unrecognized BibleGateway link; use "
+                                "[Read on BibleGateway (NIV)](URL) or [Apocrypha on BibleGateway (NRSVUE)](URL)")
         if "Epistle" in found:
             problems.append(f"{rel}:{found['Epistle'][0]}: section is labelled 'Epistle'; rename it to 'New Testament'")
             found.setdefault("New Testament", found["Epistle"])
@@ -270,24 +279,55 @@ def main():
         if order != sorted(order):
             problems.append(f"{rel}: sections are out of order (expected Old Testament, New Testament, Gospel)")
 
-        # link check
-        if link is None:
-            problems.append(f"{rel}: missing BibleGateway link")
-        else:
-            ln, url = link
-            if not url.startswith("https://www.biblegateway.com/passage/"):
-                problems.append(f"{rel}:{ln}: BibleGateway link is not an https://www.biblegateway.com/passage/ URL")
-            qs = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
-            ver = qs.get("version", [""])[0]
-            if ver != LINK_VERSION:
-                problems.append(f"{rel}:{ln}: BibleGateway link version is '{ver or 'missing'}', expected {LINK_VERSION}")
-            q = qs.get("search", [""])[0]
-            lsegs, err = parse_ref(q) if q else (None, "no search parameter")
-            if err:
-                problems.append(f"{rel}:{ln}: BibleGateway link: {err}")
-            elif lsegs != listed:
-                problems.append(f"{rel}:{ln}: BibleGateway link passages do not match the listed readings "
-                                 f"(link: {q}; readings: {'; '.join(present)})")
+        # each reading must render separately
+        for slot, (ln, text) in found.items():
+            before = lines[ln - 2] if ln >= 2 else ""
+            after = lines[ln] if ln < len(lines) else ""
+            if before.strip() or after.strip():
+                problems.append(f"{rel}:{ln}: {slot}: separate each reading with blank lines so it renders on its own")
+
+        # link checks
+        expected = {"NIV": [], "NRSVUE": []}
+        for slot in REQUIRED + OPTIONAL:
+            if slot in found:
+                segs, err = parse_ref(found[slot][1])
+                if not err:
+                    expected["NRSVUE" if slot == "Apocrypha" else "NIV"] += segs
+        for ver, label in LINK_LABELS.items():
+            entries = links[ver]
+            needed = ver == "NIV" or "Apocrypha" in found
+            if not needed:
+                if entries:
+                    problems.append(f"{rel}:{entries[0][0]}: unexpected '{label}' link; this week has no Apocrypha reading")
+                continue
+            if not entries:
+                problems.append(f"{rel}: missing '{label}' link")
+                continue
+            if len(entries) > 1:
+                problems.append(f"{rel}:{entries[1][0]}: duplicate '{label}' link")
+            for ln, url in entries:
+                if not url.startswith("https://www.biblegateway.com/passage/"):
+                    problems.append(f"{rel}:{ln}: BibleGateway link is not an https://www.biblegateway.com/passage/ URL")
+                qs = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
+                versions = qs.get("version", [])
+                if versions != [ver]:
+                    got = ",".join(versions) or "missing"
+                    problems.append(f"{rel}:{ln}: '{label}' link version is '{got}', expected {ver}")
+                search = qs.get("search", [])
+                q = search[0] if len(search) == 1 else ""
+                lsegs, err = parse_ref(q) if q else (None, "no single search parameter")
+                if err:
+                    problems.append(f"{rel}:{ln}: '{label}' link: {err}")
+                    continue
+                if ver == "NIV" and any(seg[0] in APO_BOOKS for seg in lsegs):
+                    problems.append(f"{rel}:{ln}: NIV link contains an Apocrypha reading (link: {q})")
+                if ver == "NRSVUE" and any(seg[0] not in APO_BOOKS for seg in lsegs):
+                    problems.append(f"{rel}:{ln}: NRSVUE link contains a non-Apocrypha reading (link: {q})")
+                if lsegs != expected[ver]:
+                    problems.append(f"{rel}:{ln}: '{label}' link passages do not match the listed readings (link: {q})")
+        if links["NIV"] and links["NRSVUE"]:
+            if links["NRSVUE"][0][0] < links["NIV"][-1][0]:
+                problems.append(f"{rel}: the NRSVUE link must come after the NIV link")
 
         # RCL overlap
         flagged = bool(rcl_line and re.search(r"\bOverlap\b", rcl_line))
