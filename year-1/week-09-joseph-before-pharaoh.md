@@ -2,11 +2,11 @@
 **Theme:** From prison to palace; God elevating the lowly for the sake of many.
 
 **Old Testament:** Genesis 41:1-45
-**Epistle:** Philippians 2:5-11 — Christ’s exaltation after humiliation (RCL uses this on Palm Sunday; note overlap)
-**Gospel:** Luke 1:46-55 — Magnificat, the mighty brought down, lowly lifted (RCL uses at Visitation/Advent)
+**Epistle:** Philippians 1:12-20 — Paul's imprisonment serves to spread the gospel; Christ proclaimed whether he lives or dies
+**Gospel:** Matthew 19:23-30 — "many who are first will be last, and the last will be first"
 
-**RCL check:** Genesis 41 absent. Flag Philippians 2 and Magnificat for possible alternative pairings if strict zero-overlap desired.
+**RCL check:** Genesis 41:1-45: no verse overlap with the RCL (Years A, B, C). Philippians 1:12-20: no verse overlap with the RCL (Years A, B, C). Matthew 19:23-30: no verse overlap with the RCL (Years A, B, C).
 
 **Study angle:** Joseph names his sons Manasseh and Ephraim, acknowledging both forgetting of hardship and fruitfulness. How does this shape our view of God’s redemptive timing?
 
-**BibleGateway:** http://www.biblegateway.com/passage/?search=Genesis%2041:1-45;%20Philippians%202:5-11;%20Luke%201:46-55
+**BibleGateway:** https://www.biblegateway.com/passage/?search=Genesis%2041:1-45;%20Philippians%201:12-20;%20Matthew%2019:23-30

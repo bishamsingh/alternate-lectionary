@@ -2,11 +2,11 @@
 **Theme:** Integrity under temptation; suffering for doing right.
 
 **Old Testament:** Genesis 39:1-23
-**Epistle:** 1 Peter 2:18-25 — suffering unjustly as Christ did
-**Gospel:** Matthew 5:10-12 — blessed are those persecuted for righteousness (RCL reads Sermon on the Mount in sections)
+**Epistle:** 1 Peter 3:8-12 — "if you suffer for doing what is right, you are blessed"
+**Gospel:** John 15:18-25 — "If they persecuted me, they will persecute you"
 
-**RCL check:** Genesis 39 absent (RCL jumps from sale in 37 to reveal in 45). 1 Peter 2 used in limited places. Matthew 5:10-12 is in RCL Year A Epiphany. Flag for review — possible swap to Luke 6:22-23.
+**RCL check:** Genesis 39:1-23: no verse overlap with the RCL (Years A, B, C). 1 Peter 3:8-12: no verse overlap with the RCL (Years A, B, C). John 15:18-25: no verse overlap with the RCL (Years A, B, C).
 
 **Study angle:** Joseph refuses and is imprisoned. How does this foreshadow Christ’s suffering, and what does the Lord’s presence with him mean?
 
-**BibleGateway:** http://www.biblegateway.com/passage/?search=Genesis%2039:1-23;%201%20Peter%202:18-25;%20Matthew%205:10-12
+**BibleGateway:** https://www.biblegateway.com/passage/?search=Genesis%2039:1-23;%201%20Peter%203:8-12;%20John%2015:18-25

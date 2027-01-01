@@ -1,12 +1,12 @@
 # Week 49 — Jonah and Nineveh
-**Theme:** A reluctant prophet; God’s mercy on the enemy city.
+**Theme:** A reluctant prophet; God's mercy on the enemy city.
 
-**Old Testament:** Jonah 1:1-17; 3:1-10; 4:1-11
-**Epistle:** Romans 9:15-16 — I will have mercy on whom I have mercy
-**Gospel:** Matthew 12:38-41 — the sign of Jonah (RCL uses this)
+**Old Testament:** Jonah 1:1-4:11
+**Epistle:** Romans 11:11-24 — the Gentiles grafted in; "note then the kindness and the severity of God"
+**Gospel:** Luke 11:29-36 — the sign of Jonah; the people of Nineveh repented at Jonah's preaching
 
-**RCL check:** Jonah is used in RCL (Year B Epiphany 3 and Year A Proper 20). Partial. The full book, especially chapter 4, is rarely read together.
+**RCL check:** Overlap: Jonah 1:1-4:11: RCL Year A Proper 20 uses Jonah 3:10-4:11 and Year B Epiphany 3 uses Jonah 3:1-5, 10; kept because Jonah 1:1-4:11 is the whole book read continuously, adding Jonah's flight, the storm, and his prayer from the fish (chapters 1-2). Romans 11:11-24: no verse overlap with the RCL (Years A, B, C). Luke 11:29-36: no verse overlap with the RCL (Years A, B, C).
 
 **Study angle:** Jonah is angry that God relents. What does the book do with a prophet who wants judgment more than mercy?
 
-**BibleGateway:** http://www.biblegateway.com/passage/?search=Jonah%201:1-17;%20Jonah%203:1-10;%20Jonah%204:1-11;%20Romans%209:15-16;%20Matthew%2012:38-41
+**BibleGateway:** https://www.biblegateway.com/passage/?search=Jonah%201:1-4:11;%20Romans%2011:11-24;%20Luke%2011:29-36

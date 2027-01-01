@@ -1,12 +1,12 @@
 # Week 43 — Job and God
 **Theme:** God answers out of the whirlwind; human limits and divine sovereignty.
 
-**Old Testament:** Job 38:1-41; 42:1-6
-**Epistle:** Romans 11:33-36 — the depth of the riches of God
-**Gospel:** John 1:1-5 — in the beginning was the Word (RCL uses this)
+**Old Testament:** Job 38:12-33
+**Epistle:** Romans 9:14-24 — "who indeed are you, a human being, to argue with God?"
+**Gospel:** John 8:12-20 — "I am the light of the world"
 
-**RCL check:** Job 38 is in RCL Year B Proper 24. Partial. The full speech and Job’s response are rarely engaged at length.
+**RCL check:** Job 38:12-33: no verse overlap with the RCL (Years A, B, C). Romans 9:14-24: no verse overlap with the RCL (Years A, B, C). John 8:12-20: no verse overlap with the RCL (Years A, B, C).
 
 **Study angle:** God does not explain Job’s suffering; he questions Job. What kind of answer is this, and how does Job respond?
 
-**BibleGateway:** http://www.biblegateway.com/passage/?search=Job%2038:1-41;%20Job%2042:1-6;%20Romans%2011:33-36;%20John%201:1-5
+**BibleGateway:** https://www.biblegateway.com/passage/?search=Job%2038:12-33;%20Romans%209:14-24;%20John%208:12-20

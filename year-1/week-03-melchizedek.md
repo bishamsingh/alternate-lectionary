@@ -3,10 +3,10 @@
 
 **Old Testament:** Genesis 14:17-24
 **Epistle:** Hebrews 7:1-17 — Melchizedek as type of Christ's eternal priesthood
-**Gospel:** Matthew 8:5-13 — the centurion's faith; "many will come from east and west" (Matthew 8 entirely omitted from RCL)
+**Gospel:** Matthew 8:5-13 — the centurion's faith; "many will come from east and west"
 
-**RCL check:** Genesis 14 absent. Hebrews 7 not read on RCL Sundays (Hebrews 1-5, 10-13 only). Matthew 8 entirely omitted. Clean.
+**RCL check:** Genesis 14:17-24: no verse overlap with the RCL (Years A, B, C). Hebrews 7:1-17: no verse overlap with the RCL (Years A, B, C). Matthew 8:5-13: no verse overlap with the RCL (Years A, B, C).
 
 **Study angle:** Abraham tithes to a priest who is not in his line. What does that say about where blessing originates?
 
-**BibleGateway:** http://www.biblegateway.com/passage/?search=Genesis%2014:17-24;%20Hebrews%207:1-17;%20Matthew%208:5-13
+**BibleGateway:** https://www.biblegateway.com/passage/?search=Genesis%2014:17-24;%20Hebrews%207:1-17;%20Matthew%208:5-13

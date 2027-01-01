@@ -1,12 +1,12 @@
 # Week 52 — Chronicles on David
-**Theme:** The ideal king; Chronicles’ theological retelling of David’s reign.
+**Theme:** The ideal king; Chronicles' theological retelling of David's reign and the promise of an everlasting throne.
 
-**Old Testament:** 1 Chronicles 17:1-15; 28:1-10
-**Epistle:** Hebrews 1:5 — you are my Son (citing the Davidic promise)
-**Gospel:** Luke 1:32-33 — the Lord God will give him the throne of his father David (RCL uses this)
+**Old Testament:** 1 Chronicles 17:1-15
+**Epistle:** Acts 13:16-23 — Paul recounts Israel's history: God raised up David, and from his descendants a Savior, Jesus
+**Gospel:** Matthew 9:27-31 — two blind men cry out, "Have mercy on us, Son of David!"
 
-**RCL check:** 1 and 2 Chronicles have zero readings in the RCL. Completely clean and a fitting close to the historical books.
+**RCL check:** 1 Chronicles 17:1-15: no verse overlap with the RCL (Years A, B, C). Acts 13:16-23: no verse overlap with the RCL (Years A, B, C). Matthew 9:27-31: no verse overlap with the RCL (Years A, B, C).
 
 **Study angle:** Chronicles omits David’s failures and emphasizes the temple and the covenant. How does this different telling shape our reading of the same history?
 
-**BibleGateway:** http://www.biblegateway.com/passage/?search=1%20Chronicles%2017:1-15;%201%20Chronicles%2028:1-10;%20Hebrews%201:5;%20Luke%201:32-33
+**BibleGateway:** https://www.biblegateway.com/passage/?search=1%20Chronicles%2017:1-15;%20Acts%2013:16-23;%20Matthew%209:27-31

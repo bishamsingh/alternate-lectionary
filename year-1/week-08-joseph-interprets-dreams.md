@@ -1,12 +1,12 @@
 # Week 08 — Joseph Interprets Dreams in Prison
-**Theme:** God’s timing; forgotten faithfulness and eventual exaltation.
+**Theme:** Faithful service while forgotten; waiting on God's timing.
 
 **Old Testament:** Genesis 40:1-23
-**Epistle:** James 1:2-12 — trials producing perseverance
-**Gospel:** Luke 16:1-13 — the shrewd manager (RCL omits this parable)
+**Epistle:** James 1:2-12 — trials producing perseverance; "blessed is anyone who endures temptation"
+**Gospel:** Luke 12:41-48 — servants waiting for the master's return; the faithful manager and the one who says "my master is delayed"
 
-**RCL check:** Genesis 40 absent. James 1 is used sparingly. Luke 16:1-13 not in RCL. Clean with note on James.
+**RCL check:** Genesis 40:1-23: no verse overlap with the RCL (Years A, B, C). James 1:2-12: no verse overlap with the RCL (Years A, B, C). Luke 12:41-48: no verse overlap with the RCL (Years A, B, C).
 
-**Study angle:** Joseph helps others while still imprisoned. What does the cupbearer’s forgetfulness teach about human memory versus God’s remembrance?
+**Study angle:** Joseph helps others while still imprisoned, and the cupbearer forgets him. What does faithful work look like when no one notices, and how do the servants in Jesus' parable wait for a master who delays?
 
-**BibleGateway:** http://www.biblegateway.com/passage/?search=Genesis%2040:1-23;%20James%201:2-12;%20Luke%2016:1-13
+**BibleGateway:** https://www.biblegateway.com/passage/?search=Genesis%2040:1-23;%20James%201:2-12;%20Luke%2012:41-48

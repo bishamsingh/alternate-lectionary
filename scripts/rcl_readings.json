@@ -1,0 +1,7899 @@
+{
+"source": "Vanderbilt Divinity Library, Sunday/Special Days Citation Index in Canonical Order, Revised Common Lectionary (https://lectionary.library.vanderbilt.edu/sunday-citations/), Years A, B, C, including alternate (semicontinuous/complementary) tracks, optional verses in parentheses, and Holy Week/Easter Vigil readings. Apocryphal readings omitted. start/end are chapter:verse, inclusive.",
+"readings": [
+{
+"book": "Genesis",
+"start": "11:1",
+"end": "11:9",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "Genesis",
+"start": "12:1",
+"end": "12:4",
+"days": [
+"A Lent"
+]
+},
+{
+"book": "Genesis",
+"start": "12:1",
+"end": "12:9",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "15:1",
+"end": "15:6",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "15:1",
+"end": "15:12",
+"days": [
+"C Lent"
+]
+},
+{
+"book": "Genesis",
+"start": "15:17",
+"end": "15:18",
+"days": [
+"C Lent"
+]
+},
+{
+"book": "Genesis",
+"start": "17:1",
+"end": "17:7",
+"days": [
+"B Lent"
+]
+},
+{
+"book": "Genesis",
+"start": "17:15",
+"end": "17:16",
+"days": [
+"B Lent"
+]
+},
+{
+"book": "Genesis",
+"start": "18:1",
+"end": "18:15",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "18:1",
+"end": "18:10",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "18:20",
+"end": "18:32",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "1:1",
+"end": "1:5",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "Genesis",
+"start": "21:1",
+"end": "21:7",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "21:8",
+"end": "21:21",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "22:1",
+"end": "22:14",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "22:1",
+"end": "22:18",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Genesis",
+"start": "24:34",
+"end": "24:38",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "24:42",
+"end": "24:49",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "24:58",
+"end": "24:67",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "25:19",
+"end": "25:34",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "28:10",
+"end": "28:19",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "29:15",
+"end": "29:28",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "2:15",
+"end": "2:17",
+"days": [
+"A Lent"
+]
+},
+{
+"book": "Genesis",
+"start": "2:18",
+"end": "2:24",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "32:22",
+"end": "32:31",
+"days": [
+"A Season after Pentecost",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "37:1",
+"end": "37:4",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "37:12",
+"end": "37:28",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "3:1",
+"end": "3:7",
+"days": [
+"A Lent"
+]
+},
+{
+"book": "Genesis",
+"start": "3:8",
+"end": "3:15",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "45:1",
+"end": "45:15",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "45:15",
+"end": "45:15",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "Genesis",
+"start": "45:3",
+"end": "45:11",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "Genesis",
+"start": "50:15",
+"end": "50:21",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "6:9",
+"end": "6:22",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "7:1",
+"end": "7:5",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Genesis",
+"start": "7:11",
+"end": "7:18",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Genesis",
+"start": "7:24",
+"end": "7:24",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "8:14",
+"end": "8:19",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Genesis",
+"start": "8:6",
+"end": "8:18",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Genesis",
+"start": "9:8",
+"end": "9:13",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Genesis",
+"start": "9:8",
+"end": "9:17",
+"days": [
+"B Lent"
+]
+},
+{
+"book": "Exodus",
+"start": "12:1",
+"end": "12:4",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "Exodus",
+"start": "12:1",
+"end": "12:14",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Exodus",
+"start": "12:11",
+"end": "12:14",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "Exodus",
+"start": "12:5",
+"end": "12:10",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "Exodus",
+"start": "14:10",
+"end": "14:31",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Exodus",
+"start": "14:19",
+"end": "14:31",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Exodus",
+"start": "15:1",
+"end": "15:11",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Exodus",
+"start": "15:1",
+"end": "15:13",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Exodus",
+"start": "15:17",
+"end": "15:18",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Exodus",
+"start": "15:20",
+"end": "15:21",
+"days": [
+"A Easter",
+"A Season after Pentecost",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Exodus",
+"start": "16:2",
+"end": "16:15",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Exodus",
+"start": "16:2",
+"end": "16:4",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Exodus",
+"start": "16:9",
+"end": "16:15",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Exodus",
+"start": "17:1",
+"end": "17:7",
+"days": [
+"A Lent",
+"A Season after Pentecost"
+]
+},
+{
+"book": "Exodus",
+"start": "19:2",
+"end": "19:8",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Exodus",
+"start": "1:8",
+"end": "2:10",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Exodus",
+"start": "20:1",
+"end": "20:4",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Exodus",
+"start": "20:1",
+"end": "20:17",
+"days": [
+"B Lent"
+]
+},
+{
+"book": "Exodus",
+"start": "20:12",
+"end": "20:20",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Exodus",
+"start": "20:7",
+"end": "20:9",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Exodus",
+"start": "24:12",
+"end": "24:18",
+"days": [
+"A Epiphany"
+]
+},
+{
+"book": "Exodus",
+"start": "32:1",
+"end": "32:14",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Exodus",
+"start": "32:7",
+"end": "32:14",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Exodus",
+"start": "33:12",
+"end": "33:23",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Exodus",
+"start": "34:29",
+"end": "34:35",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "Exodus",
+"start": "3:1",
+"end": "3:15",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Leviticus",
+"start": "19:1",
+"end": "19:2",
+"days": [
+"A Epiphany",
+"A Season after Pentecost"
+]
+},
+{
+"book": "Leviticus",
+"start": "19:15",
+"end": "19:18",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Leviticus",
+"start": "19:9",
+"end": "19:18",
+"days": [
+"A Epiphany"
+]
+},
+{
+"book": "Numbers",
+"start": "11:10",
+"end": "11:16",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Numbers",
+"start": "11:24",
+"end": "11:30",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "Numbers",
+"start": "11:24",
+"end": "11:29",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Numbers",
+"start": "11:4",
+"end": "11:6",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Numbers",
+"start": "21:4",
+"end": "21:9",
+"days": [
+"A Season after Pentecost",
+"B Lent",
+"B Season after Pentecost",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Numbers",
+"start": "6:22",
+"end": "6:27",
+"days": [
+"A Christmas",
+"B Christmas",
+"C Christmas"
+]
+},
+{
+"book": "Deuteronomy",
+"start": "11:18",
+"end": "11:21",
+"days": [
+"A Epiphany",
+"A Season after Pentecost"
+]
+},
+{
+"book": "Deuteronomy",
+"start": "11:26",
+"end": "11:28",
+"days": [
+"A Epiphany",
+"A Season after Pentecost"
+]
+},
+{
+"book": "Deuteronomy",
+"start": "18:15",
+"end": "18:20",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "Deuteronomy",
+"start": "26:1",
+"end": "26:11",
+"days": [
+"C Lent",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Deuteronomy",
+"start": "30:15",
+"end": "30:20",
+"days": [
+"A Epiphany",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Deuteronomy",
+"start": "30:9",
+"end": "30:14",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Deuteronomy",
+"start": "34:1",
+"end": "34:12",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Deuteronomy",
+"start": "4:1",
+"end": "4:2",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Deuteronomy",
+"start": "4:6",
+"end": "4:9",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Deuteronomy",
+"start": "5:12",
+"end": "5:15",
+"days": [
+"B Epiphany",
+"B Season after Pentecost"
+]
+},
+{
+"book": "Deuteronomy",
+"start": "6:1",
+"end": "6:9",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Deuteronomy",
+"start": "8:7",
+"end": "8:18",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Joshua",
+"start": "24:1",
+"end": "24:3",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Joshua",
+"start": "24:1",
+"end": "24:2",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Joshua",
+"start": "24:14",
+"end": "24:25",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Joshua",
+"start": "24:14",
+"end": "24:18",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Joshua",
+"start": "3:7",
+"end": "3:17",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Joshua",
+"start": "5:9",
+"end": "5:12",
+"days": [
+"C Lent"
+]
+},
+{
+"book": "Judges",
+"start": "4:1",
+"end": "4:7",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Ruth",
+"start": "1:1",
+"end": "1:18",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Ruth",
+"start": "3:1",
+"end": "3:5",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Ruth",
+"start": "4:13",
+"end": "4:17",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "1 Samuel",
+"start": "11:14",
+"end": "11:15",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "1 Samuel",
+"start": "16:1",
+"end": "16:13",
+"days": [
+"A Lent"
+]
+},
+{
+"book": "1 Samuel",
+"start": "17:1",
+"end": "17:1",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "1 Samuel",
+"start": "17:19",
+"end": "17:23",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "1 Samuel",
+"start": "17:32",
+"end": "17:49",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "1 Samuel",
+"start": "17:4",
+"end": "17:11",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "1 Samuel",
+"start": "17:57",
+"end": "18:5",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "1 Samuel",
+"start": "18:10",
+"end": "18:16",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "1 Samuel",
+"start": "1:4",
+"end": "1:20",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "1 Samuel",
+"start": "2:1",
+"end": "2:10",
+"days": [
+"A Season after Pentecost",
+"B Season after Pentecost",
+"C Easter",
+"C Season after Pentecost"
+]
+},
+{
+"book": "1 Samuel",
+"start": "2:18",
+"end": "2:20",
+"days": [
+"C Christmas"
+]
+},
+{
+"book": "1 Samuel",
+"start": "2:26",
+"end": "2:26",
+"days": [
+"C Christmas"
+]
+},
+{
+"book": "1 Samuel",
+"start": "3:1",
+"end": "3:10",
+"days": [
+"B Epiphany",
+"B Season after Pentecost"
+]
+},
+{
+"book": "1 Samuel",
+"start": "3:11",
+"end": "3:20",
+"days": [
+"B Epiphany",
+"B Season after Pentecost"
+]
+},
+{
+"book": "1 Samuel",
+"start": "8:12",
+"end": "8:15",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "1 Samuel",
+"start": "8:16",
+"end": "8:20",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "1 Samuel",
+"start": "8:4",
+"end": "8:11",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Samuel",
+"start": "11:1",
+"end": "11:15",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Samuel",
+"start": "11:26",
+"end": "12:10",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "2 Samuel",
+"start": "12:13",
+"end": "12:15",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "2 Samuel",
+"start": "18:15",
+"end": "18:15",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Samuel",
+"start": "18:31",
+"end": "18:33",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Samuel",
+"start": "18:5",
+"end": "18:9",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Samuel",
+"start": "1:1",
+"end": "1:1",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Samuel",
+"start": "1:17",
+"end": "1:27",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Samuel",
+"start": "23:1",
+"end": "23:7",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Samuel",
+"start": "5:1",
+"end": "5:5",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Samuel",
+"start": "5:9",
+"end": "5:10",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Samuel",
+"start": "6:1",
+"end": "6:5",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Samuel",
+"start": "6:12",
+"end": "6:19",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Samuel",
+"start": "7:1",
+"end": "7:11",
+"days": [
+"B Advent"
+]
+},
+{
+"book": "2 Samuel",
+"start": "7:1",
+"end": "7:14",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Samuel",
+"start": "7:16",
+"end": "7:16",
+"days": [
+"B Advent"
+]
+},
+{
+"book": "1 Kings",
+"start": "17:17",
+"end": "17:24",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "1 Kings",
+"start": "17:8",
+"end": "17:16",
+"days": [
+"B Season after Pentecost",
+"C Season after Pentecost"
+]
+},
+{
+"book": "1 Kings",
+"start": "18:20",
+"end": "18:21",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "1 Kings",
+"start": "18:22",
+"end": "18:29",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "1 Kings",
+"start": "18:30",
+"end": "18:39",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "1 Kings",
+"start": "19:1",
+"end": "19:4",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "1 Kings",
+"start": "19:15",
+"end": "19:16",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "1 Kings",
+"start": "19:19",
+"end": "19:21",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "1 Kings",
+"start": "19:4",
+"end": "19:8",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "1 Kings",
+"start": "19:5",
+"end": "19:7",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "1 Kings",
+"start": "19:8",
+"end": "19:15",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "1 Kings",
+"start": "19:9",
+"end": "19:18",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "1 Kings",
+"start": "21:1",
+"end": "21:10",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "1 Kings",
+"start": "21:11",
+"end": "21:14",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "1 Kings",
+"start": "21:15",
+"end": "21:21",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "1 Kings",
+"start": "2:10",
+"end": "2:12",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "1 Kings",
+"start": "3:3",
+"end": "3:14",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "1 Kings",
+"start": "3:5",
+"end": "3:12",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "1 Kings",
+"start": "8:1",
+"end": "8:1",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "1 Kings",
+"start": "8:10",
+"end": "8:11",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "1 Kings",
+"start": "8:22",
+"end": "8:30",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "1 Kings",
+"start": "8:22",
+"end": "8:23",
+"days": [
+"C Epiphany",
+"C Season after Pentecost"
+]
+},
+{
+"book": "1 Kings",
+"start": "8:41",
+"end": "8:43",
+"days": [
+"B Season after Pentecost",
+"C Epiphany",
+"C Season after Pentecost"
+]
+},
+{
+"book": "1 Kings",
+"start": "8:6",
+"end": "8:6",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Kings",
+"start": "2:1",
+"end": "2:12",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "2 Kings",
+"start": "2:1",
+"end": "2:2",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "2 Kings",
+"start": "2:6",
+"end": "2:14",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "2 Kings",
+"start": "4:42",
+"end": "4:44",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Kings",
+"start": "5:1",
+"end": "5:14",
+"days": [
+"B Epiphany",
+"C Season after Pentecost"
+]
+},
+{
+"book": "2 Kings",
+"start": "5:1",
+"end": "5:3",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "2 Kings",
+"start": "5:7",
+"end": "5:15",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Nehemiah",
+"start": "8:1",
+"end": "8:3",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "Nehemiah",
+"start": "8:5",
+"end": "8:6",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "Nehemiah",
+"start": "8:8",
+"end": "8:10",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "Esther",
+"start": "7:1",
+"end": "7:6",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Esther",
+"start": "7:9",
+"end": "7:10",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Esther",
+"start": "9:20",
+"end": "9:22",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Job",
+"start": "14:1",
+"end": "14:14",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "Job",
+"start": "19:23",
+"end": "19:27",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Job",
+"start": "1:1",
+"end": "1:1",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Job",
+"start": "23:1",
+"end": "23:9",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Job",
+"start": "23:16",
+"end": "23:17",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Job",
+"start": "2:1",
+"end": "2:10",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Job",
+"start": "38:1",
+"end": "38:7",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Job",
+"start": "38:1",
+"end": "38:11",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Job",
+"start": "38:34",
+"end": "38:41",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Job",
+"start": "42:1",
+"end": "42:6",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Job",
+"start": "42:10",
+"end": "42:17",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "103:1",
+"end": "103:7",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "103:1",
+"end": "103:13",
+"days": [
+"B Epiphany",
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "103:1",
+"end": "103:8",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "103:22",
+"end": "103:22",
+"days": [
+"B Epiphany",
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "103:8",
+"end": "103:13",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "104:1",
+"end": "104:9",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "104:24",
+"end": "104:34",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Psalms",
+"start": "104:24",
+"end": "104:24",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "104:35",
+"end": "104:35",
+"days": [
+"A Easter",
+"B Season after Pentecost",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Psalms",
+"start": "105:1",
+"end": "105:6",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "105:1",
+"end": "105:11",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "105:16",
+"end": "105:22",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "105:23",
+"end": "105:26",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "105:37",
+"end": "105:45",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "105:45",
+"end": "105:45",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "106:1",
+"end": "106:6",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "106:19",
+"end": "106:23",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "107:1",
+"end": "107:7",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "107:1",
+"end": "107:3",
+"days": [
+"B Lent",
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "107:1",
+"end": "107:9",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "107:17",
+"end": "107:22",
+"days": [
+"B Lent"
+]
+},
+{
+"book": "Psalms",
+"start": "107:23",
+"end": "107:32",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "107:33",
+"end": "107:37",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "107:43",
+"end": "107:43",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "116:1",
+"end": "116:2",
+"days": [
+"A Holy Week",
+"A Season after Pentecost",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "Psalms",
+"start": "116:1",
+"end": "116:4",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "Psalms",
+"start": "116:1",
+"end": "116:9",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "116:12",
+"end": "116:19",
+"days": [
+"A Holy Week",
+"A Season after Pentecost",
+"A Easter",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "Psalms",
+"start": "118:1",
+"end": "118:2",
+"days": [
+"A Easter",
+"A Lent",
+"B Easter",
+"B Lent",
+"C Easter",
+"C Lent"
+]
+},
+{
+"book": "Psalms",
+"start": "118:14",
+"end": "118:24",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Psalms",
+"start": "118:14",
+"end": "118:29",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "Psalms",
+"start": "118:19",
+"end": "118:29",
+"days": [
+"A Lent",
+"B Lent",
+"C Lent"
+]
+},
+{
+"book": "Psalms",
+"start": "119:1",
+"end": "119:8",
+"days": [
+"A Epiphany",
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "119:105",
+"end": "119:112",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "119:129",
+"end": "119:136",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "119:137",
+"end": "119:144",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "119:33",
+"end": "119:40",
+"days": [
+"A Epiphany",
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "119:9",
+"end": "119:16",
+"days": [
+"B Lent"
+]
+},
+{
+"book": "Psalms",
+"start": "119:97",
+"end": "119:104",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "132:1",
+"end": "132:12",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "132:13",
+"end": "132:18",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "136:1",
+"end": "136:9",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Psalms",
+"start": "136:23",
+"end": "136:26",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Psalms",
+"start": "139:1",
+"end": "139:12",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "139:1",
+"end": "139:6",
+"days": [
+"B Epiphany",
+"B Season after Pentecost",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "139:13",
+"end": "139:18",
+"days": [
+"B Epiphany",
+"B Season after Pentecost",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "139:23",
+"end": "139:24",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "145:1",
+"end": "145:8",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "145:1",
+"end": "145:5",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "145:10",
+"end": "145:18",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "145:14",
+"end": "145:21",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "145:17",
+"end": "145:21",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "145:8",
+"end": "145:9",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "145:8",
+"end": "145:14",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "146:5",
+"end": "146:10",
+"days": [
+"A Advent"
+]
+},
+{
+"book": "Psalms",
+"start": "147:1",
+"end": "147:11",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "Psalms",
+"start": "147:12",
+"end": "147:20",
+"days": [
+"A Christmas",
+"B Christmas",
+"C Christmas"
+]
+},
+{
+"book": "Psalms",
+"start": "147:20",
+"end": "147:20",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "Psalms",
+"start": "17:1",
+"end": "17:7",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "17:1",
+"end": "17:9",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "17:15",
+"end": "17:15",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "19:7",
+"end": "19:14",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "22:1",
+"end": "22:15",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "22:19",
+"end": "22:28",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "22:23",
+"end": "22:31",
+"days": [
+"B Lent"
+]
+},
+{
+"book": "Psalms",
+"start": "22:25",
+"end": "22:31",
+"days": [
+"B Easter"
+]
+},
+{
+"book": "Psalms",
+"start": "24:7",
+"end": "24:10",
+"days": [
+"A Epiphany",
+"B Epiphany",
+"C Epiphany"
+]
+},
+{
+"book": "Psalms",
+"start": "25:1",
+"end": "25:9",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "25:1",
+"end": "25:10",
+"days": [
+"B Lent",
+"C Advent",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "26:1",
+"end": "26:8",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "27:1",
+"end": "27:1",
+"days": [
+"A Epiphany"
+]
+},
+{
+"book": "Psalms",
+"start": "27:4",
+"end": "27:9",
+"days": [
+"A Epiphany"
+]
+},
+{
+"book": "Psalms",
+"start": "31:1",
+"end": "31:4",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "Psalms",
+"start": "31:1",
+"end": "31:5",
+"days": [
+"A Easter",
+"A Epiphany",
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "31:15",
+"end": "31:16",
+"days": [
+"A Holy Week",
+"A Easter",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "Psalms",
+"start": "31:19",
+"end": "31:24",
+"days": [
+"A Epiphany",
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "31:9",
+"end": "31:16",
+"days": [
+"A Lent",
+"B Lent",
+"C Lent"
+]
+},
+{
+"book": "Psalms",
+"start": "32:1",
+"end": "32:7",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "33:1",
+"end": "33:12",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "33:12",
+"end": "33:22",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "34:1",
+"end": "34:10",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "34:1",
+"end": "34:8",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "34:15",
+"end": "34:22",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "34:19",
+"end": "34:22",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "34:22",
+"end": "34:22",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "34:9",
+"end": "34:14",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "36:5",
+"end": "36:11",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "Psalms",
+"start": "36:5",
+"end": "36:10",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "Psalms",
+"start": "37:1",
+"end": "37:9",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "37:1",
+"end": "37:11",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "Psalms",
+"start": "37:39",
+"end": "37:40",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "Psalms",
+"start": "40:1",
+"end": "40:11",
+"days": [
+"A Epiphany"
+]
+},
+{
+"book": "Psalms",
+"start": "40:5",
+"end": "40:10",
+"days": [
+"A Lent",
+"B Lent",
+"B Easter",
+"C Lent",
+"C Easter"
+]
+},
+{
+"book": "Psalms",
+"start": "45:1",
+"end": "45:2",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "45:10",
+"end": "45:17",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "45:6",
+"end": "45:9",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "49:1",
+"end": "49:12",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "50:1",
+"end": "50:6",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "Psalms",
+"start": "50:1",
+"end": "50:8",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "50:22",
+"end": "50:23",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "50:7",
+"end": "50:15",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "51:1",
+"end": "51:17",
+"days": [
+"A Lent",
+"B Lent",
+"C Lent"
+]
+},
+{
+"book": "Psalms",
+"start": "51:1",
+"end": "51:12",
+"days": [
+"B Lent",
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "51:1",
+"end": "51:10",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "5:1",
+"end": "5:8",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "62:5",
+"end": "62:12",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "Psalms",
+"start": "63:1",
+"end": "63:8",
+"days": [
+"C Lent"
+]
+},
+{
+"book": "Psalms",
+"start": "65:1",
+"end": "65:8",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "65:9",
+"end": "65:13",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "66:1",
+"end": "66:9",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "66:1",
+"end": "66:12",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "66:8",
+"end": "66:20",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "Psalms",
+"start": "68:1",
+"end": "68:10",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "Psalms",
+"start": "68:32",
+"end": "68:35",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "Psalms",
+"start": "69:11",
+"end": "69:15",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "69:16",
+"end": "69:18",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "69:7",
+"end": "69:10",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "71:1",
+"end": "71:14",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "Psalms",
+"start": "71:1",
+"end": "71:6",
+"days": [
+"C Epiphany",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "72:1",
+"end": "72:7",
+"days": [
+"A Epiphany",
+"A Advent",
+"B Epiphany",
+"C Epiphany"
+]
+},
+{
+"book": "Psalms",
+"start": "72:10",
+"end": "72:14",
+"days": [
+"A Epiphany",
+"B Epiphany",
+"C Epiphany"
+]
+},
+{
+"book": "Psalms",
+"start": "72:18",
+"end": "72:19",
+"days": [
+"A Advent"
+]
+},
+{
+"book": "Psalms",
+"start": "77:1",
+"end": "77:2",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "77:11",
+"end": "77:20",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "78:1",
+"end": "78:2",
+"days": [
+"A Season after Pentecost",
+"B Season after Pentecost",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "78:1",
+"end": "78:4",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "78:1",
+"end": "78:7",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "78:12",
+"end": "78:16",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "78:23",
+"end": "78:29",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "78:34",
+"end": "78:38",
+"days": [
+"A Season after Pentecost",
+"B Season after Pentecost",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "79:1",
+"end": "79:9",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "80:1",
+"end": "80:7",
+"days": [
+"A Advent",
+"B Advent",
+"C Advent"
+]
+},
+{
+"book": "Psalms",
+"start": "80:1",
+"end": "80:2",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "80:17",
+"end": "80:19",
+"days": [
+"A Advent",
+"B Advent"
+]
+},
+{
+"book": "Psalms",
+"start": "80:7",
+"end": "80:15",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "80:8",
+"end": "80:19",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "81:1",
+"end": "81:10",
+"days": [
+"B Epiphany",
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "81:1",
+"end": "81:1",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "81:10",
+"end": "81:16",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "84:1",
+"end": "84:7",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "85:1",
+"end": "85:2",
+"days": [
+"B Advent"
+]
+},
+{
+"book": "Psalms",
+"start": "85:8",
+"end": "85:13",
+"days": [
+"A Season after Pentecost",
+"B Advent",
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "86:1",
+"end": "86:10",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "86:11",
+"end": "86:17",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "86:16",
+"end": "86:17",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "89:1",
+"end": "89:4",
+"days": [
+"A Season after Pentecost",
+"B Advent"
+]
+},
+{
+"book": "Psalms",
+"start": "89:15",
+"end": "89:18",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "89:19",
+"end": "89:26",
+"days": [
+"B Advent"
+]
+},
+{
+"book": "Psalms",
+"start": "89:20",
+"end": "89:37",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "90:1",
+"end": "90:6",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "90:1",
+"end": "90:8",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "90:12",
+"end": "90:12",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "90:12",
+"end": "90:17",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "90:13",
+"end": "90:17",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "90:9",
+"end": "90:11",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "91:1",
+"end": "91:2",
+"days": [
+"C Lent"
+]
+},
+{
+"book": "Psalms",
+"start": "91:1",
+"end": "91:6",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "91:14",
+"end": "91:16",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "91:9",
+"end": "91:16",
+"days": [
+"B Season after Pentecost",
+"C Lent"
+]
+},
+{
+"book": "Psalms",
+"start": "92:1",
+"end": "92:4",
+"days": [
+"B Season after Pentecost",
+"C Epiphany",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "92:12",
+"end": "92:15",
+"days": [
+"B Season after Pentecost",
+"C Epiphany",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "95:1",
+"end": "95:7",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "96:1",
+"end": "96:9",
+"days": [
+"A Season after Pentecost",
+"C Epiphany",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "96:10",
+"end": "96:13",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "98:1",
+"end": "98:5",
+"days": [
+"A Season after Pentecost",
+"B Season after Pentecost",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Psalms",
+"start": "9:9",
+"end": "9:20",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Proverbs",
+"start": "1:20",
+"end": "1:33",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Proverbs",
+"start": "22:1",
+"end": "22:2",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Proverbs",
+"start": "22:22",
+"end": "22:23",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Proverbs",
+"start": "22:8",
+"end": "22:9",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Proverbs",
+"start": "25:6",
+"end": "25:7",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Proverbs",
+"start": "31:10",
+"end": "31:31",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Proverbs",
+"start": "8:1",
+"end": "8:8",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Proverbs",
+"start": "8:1",
+"end": "8:4",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Proverbs",
+"start": "8:19",
+"end": "8:21",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Proverbs",
+"start": "8:22",
+"end": "8:31",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Proverbs",
+"start": "9:1",
+"end": "9:6",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Proverbs",
+"start": "9:4",
+"end": "9:6",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Ecclesiastes",
+"start": "1:12",
+"end": "1:14",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Ecclesiastes",
+"start": "1:2",
+"end": "1:2",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Ecclesiastes",
+"start": "2:18",
+"end": "2:23",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Ecclesiastes",
+"start": "3:1",
+"end": "3:13",
+"days": [
+"A Christmas",
+"B Christmas",
+"C Christmas"
+]
+},
+{
+"book": "Song of Solomon",
+"start": "2:8",
+"end": "2:13",
+"days": [
+"A Season after Pentecost",
+"B Season after Pentecost"
+]
+},
+{
+"book": "Isaiah",
+"start": "11:1",
+"end": "11:10",
+"days": [
+"A Advent"
+]
+},
+{
+"book": "Isaiah",
+"start": "12:2",
+"end": "12:6",
+"days": [
+"A Easter",
+"B Easter",
+"C Advent",
+"C Easter"
+]
+},
+{
+"book": "Isaiah",
+"start": "1:1",
+"end": "1:1",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Isaiah",
+"start": "1:10",
+"end": "1:20",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Isaiah",
+"start": "1:10",
+"end": "1:18",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Isaiah",
+"start": "25:1",
+"end": "25:9",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Isaiah",
+"start": "25:6",
+"end": "25:9",
+"days": [
+"A Easter",
+"B Easter",
+"B Season after Pentecost",
+"C Easter"
+]
+},
+{
+"book": "Isaiah",
+"start": "2:1",
+"end": "2:5",
+"days": [
+"A Advent"
+]
+},
+{
+"book": "Isaiah",
+"start": "35:1",
+"end": "35:10",
+"days": [
+"A Advent"
+]
+},
+{
+"book": "Isaiah",
+"start": "35:4",
+"end": "35:7",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Isaiah",
+"start": "40:1",
+"end": "40:11",
+"days": [
+"B Advent"
+]
+},
+{
+"book": "Isaiah",
+"start": "40:21",
+"end": "40:31",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "Isaiah",
+"start": "42:1",
+"end": "42:9",
+"days": [
+"A Epiphany",
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "Isaiah",
+"start": "43:1",
+"end": "43:7",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "Isaiah",
+"start": "43:16",
+"end": "43:21",
+"days": [
+"C Lent"
+]
+},
+{
+"book": "Isaiah",
+"start": "43:18",
+"end": "43:25",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "Isaiah",
+"start": "44:6",
+"end": "44:8",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Isaiah",
+"start": "45:1",
+"end": "45:7",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Isaiah",
+"start": "49:1",
+"end": "49:7",
+"days": [
+"A Epiphany",
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "Isaiah",
+"start": "49:8",
+"end": "49:16",
+"days": [
+"A Epiphany",
+"A Season after Pentecost"
+]
+},
+{
+"book": "Isaiah",
+"start": "50:4",
+"end": "50:9",
+"days": [
+"A Lent",
+"A Holy Week",
+"B Lent",
+"B Holy Week",
+"B Season after Pentecost",
+"C Lent",
+"C Holy Week"
+]
+},
+{
+"book": "Isaiah",
+"start": "51:1",
+"end": "51:6",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Isaiah",
+"start": "52:13",
+"end": "53:12",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "Isaiah",
+"start": "52:7",
+"end": "52:10",
+"days": [
+"A Christmas",
+"B Christmas",
+"C Christmas"
+]
+},
+{
+"book": "Isaiah",
+"start": "53:4",
+"end": "53:12",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Isaiah",
+"start": "55:1",
+"end": "55:5",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Isaiah",
+"start": "55:1",
+"end": "55:11",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Isaiah",
+"start": "55:1",
+"end": "55:9",
+"days": [
+"C Lent"
+]
+},
+{
+"book": "Isaiah",
+"start": "55:10",
+"end": "55:13",
+"days": [
+"A Season after Pentecost",
+"C Epiphany",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Isaiah",
+"start": "56:1",
+"end": "56:1",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Isaiah",
+"start": "56:6",
+"end": "56:8",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Isaiah",
+"start": "58:1",
+"end": "58:9",
+"days": [
+"A Epiphany"
+]
+},
+{
+"book": "Isaiah",
+"start": "58:1",
+"end": "58:12",
+"days": [
+"A Lent",
+"B Lent",
+"C Lent"
+]
+},
+{
+"book": "Isaiah",
+"start": "58:9",
+"end": "58:12",
+"days": [
+"A Epiphany"
+]
+},
+{
+"book": "Isaiah",
+"start": "58:9",
+"end": "58:14",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Isaiah",
+"start": "5:1",
+"end": "5:7",
+"days": [
+"A Season after Pentecost",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Isaiah",
+"start": "60:1",
+"end": "60:6",
+"days": [
+"A Epiphany",
+"B Epiphany",
+"C Epiphany"
+]
+},
+{
+"book": "Isaiah",
+"start": "61:1",
+"end": "61:4",
+"days": [
+"B Advent"
+]
+},
+{
+"book": "Isaiah",
+"start": "61:10",
+"end": "62:3",
+"days": [
+"B Christmas"
+]
+},
+{
+"book": "Isaiah",
+"start": "61:8",
+"end": "61:11",
+"days": [
+"B Advent"
+]
+},
+{
+"book": "Isaiah",
+"start": "62:1",
+"end": "62:5",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "Isaiah",
+"start": "62:6",
+"end": "62:12",
+"days": [
+"A Christmas",
+"B Christmas",
+"C Christmas"
+]
+},
+{
+"book": "Isaiah",
+"start": "63:7",
+"end": "63:9",
+"days": [
+"A Christmas"
+]
+},
+{
+"book": "Isaiah",
+"start": "64:1",
+"end": "64:9",
+"days": [
+"B Advent"
+]
+},
+{
+"book": "Isaiah",
+"start": "65:1",
+"end": "65:9",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Isaiah",
+"start": "65:17",
+"end": "65:25",
+"days": [
+"C Easter",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Isaiah",
+"start": "66:10",
+"end": "66:14",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Isaiah",
+"start": "6:1",
+"end": "6:8",
+"days": [
+"B Season after Pentecost",
+"C Epiphany"
+]
+},
+{
+"book": "Isaiah",
+"start": "6:9",
+"end": "6:13",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "Isaiah",
+"start": "7:10",
+"end": "7:14",
+"days": [
+"A Lent",
+"B Lent",
+"B Easter",
+"C Lent",
+"C Easter"
+]
+},
+{
+"book": "Isaiah",
+"start": "7:10",
+"end": "7:16",
+"days": [
+"A Advent"
+]
+},
+{
+"book": "Isaiah",
+"start": "9:1",
+"end": "9:4",
+"days": [
+"A Epiphany"
+]
+},
+{
+"book": "Isaiah",
+"start": "9:2",
+"end": "9:7",
+"days": [
+"A Christmas",
+"B Christmas",
+"C Christmas"
+]
+},
+{
+"book": "Jeremiah",
+"start": "11:18",
+"end": "11:20",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Jeremiah",
+"start": "14:19",
+"end": "14:22",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Jeremiah",
+"start": "14:7",
+"end": "14:10",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Jeremiah",
+"start": "15:15",
+"end": "15:21",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Jeremiah",
+"start": "17:5",
+"end": "17:10",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "Jeremiah",
+"start": "18:1",
+"end": "18:11",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Jeremiah",
+"start": "1:4",
+"end": "1:10",
+"days": [
+"C Epiphany",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Jeremiah",
+"start": "20:7",
+"end": "20:13",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Jeremiah",
+"start": "23:1",
+"end": "23:6",
+"days": [
+"B Season after Pentecost",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Jeremiah",
+"start": "23:23",
+"end": "23:29",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Jeremiah",
+"start": "28:5",
+"end": "28:9",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Jeremiah",
+"start": "29:1",
+"end": "29:1",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Jeremiah",
+"start": "29:4",
+"end": "29:7",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Jeremiah",
+"start": "2:4",
+"end": "2:13",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Jeremiah",
+"start": "31:1",
+"end": "31:6",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "Jeremiah",
+"start": "31:27",
+"end": "31:34",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Jeremiah",
+"start": "31:31",
+"end": "31:34",
+"days": [
+"B Lent"
+]
+},
+{
+"book": "Jeremiah",
+"start": "31:7",
+"end": "31:14",
+"days": [
+"A Christmas",
+"B Christmas",
+"C Christmas"
+]
+},
+{
+"book": "Jeremiah",
+"start": "31:7",
+"end": "31:9",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Jeremiah",
+"start": "32:1",
+"end": "32:3",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Jeremiah",
+"start": "32:6",
+"end": "32:15",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Jeremiah",
+"start": "33:14",
+"end": "33:16",
+"days": [
+"C Advent"
+]
+},
+{
+"book": "Jeremiah",
+"start": "4:11",
+"end": "4:12",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Jeremiah",
+"start": "4:22",
+"end": "4:28",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Jeremiah",
+"start": "8:18",
+"end": "9:1",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Lamentations",
+"start": "1:1",
+"end": "1:6",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Lamentations",
+"start": "3:1",
+"end": "3:9",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "Lamentations",
+"start": "3:19",
+"end": "3:24",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "Lamentations",
+"start": "3:19",
+"end": "3:26",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Lamentations",
+"start": "3:22",
+"end": "3:33",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Ezekiel",
+"start": "17:22",
+"end": "17:24",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Ezekiel",
+"start": "18:1",
+"end": "18:4",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Ezekiel",
+"start": "18:25",
+"end": "18:32",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Ezekiel",
+"start": "2:1",
+"end": "2:5",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Ezekiel",
+"start": "33:7",
+"end": "33:11",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Ezekiel",
+"start": "34:11",
+"end": "34:16",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Ezekiel",
+"start": "34:20",
+"end": "34:24",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Ezekiel",
+"start": "36:24",
+"end": "36:28",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Ezekiel",
+"start": "37:1",
+"end": "37:14",
+"days": [
+"A Lent",
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Daniel",
+"start": "12:1",
+"end": "12:3",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Daniel",
+"start": "7:1",
+"end": "7:3",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Daniel",
+"start": "7:13",
+"end": "7:14",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Daniel",
+"start": "7:15",
+"end": "7:18",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Daniel",
+"start": "7:9",
+"end": "7:10",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Hosea",
+"start": "11:1",
+"end": "11:11",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Hosea",
+"start": "1:2",
+"end": "1:10",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Hosea",
+"start": "2:14",
+"end": "2:20",
+"days": [
+"B Epiphany",
+"B Season after Pentecost"
+]
+},
+{
+"book": "Hosea",
+"start": "5:15",
+"end": "6:6",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Joel",
+"start": "2:1",
+"end": "2:2",
+"days": [
+"A Lent",
+"B Lent",
+"C Lent"
+]
+},
+{
+"book": "Joel",
+"start": "2:12",
+"end": "2:17",
+"days": [
+"A Lent",
+"B Lent",
+"C Lent"
+]
+},
+{
+"book": "Joel",
+"start": "2:21",
+"end": "2:27",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Joel",
+"start": "2:23",
+"end": "2:32",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Amos",
+"start": "5:10",
+"end": "5:15",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Amos",
+"start": "5:18",
+"end": "5:24",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Amos",
+"start": "5:6",
+"end": "5:7",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Amos",
+"start": "6:1",
+"end": "6:1",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Amos",
+"start": "6:4",
+"end": "6:7",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Amos",
+"start": "7:7",
+"end": "7:15",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Amos",
+"start": "7:7",
+"end": "7:17",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Amos",
+"start": "8:1",
+"end": "8:12",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Amos",
+"start": "8:4",
+"end": "8:7",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Jonah",
+"start": "3:1",
+"end": "3:5",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "Jonah",
+"start": "3:10",
+"end": "4:11",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Jonah",
+"start": "3:10",
+"end": "3:10",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "Micah",
+"start": "3:5",
+"end": "3:12",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Micah",
+"start": "5:2",
+"end": "5:5",
+"days": [
+"C Advent"
+]
+},
+{
+"book": "Micah",
+"start": "6:1",
+"end": "6:8",
+"days": [
+"A Epiphany"
+]
+},
+{
+"book": "Habakkuk",
+"start": "1:1",
+"end": "1:4",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Habakkuk",
+"start": "2:1",
+"end": "2:4",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Zephaniah",
+"start": "1:12",
+"end": "1:18",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Zephaniah",
+"start": "1:7",
+"end": "1:7",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Zephaniah",
+"start": "3:14",
+"end": "3:20",
+"days": [
+"A Easter",
+"B Easter",
+"C Advent",
+"C Easter"
+]
+},
+{
+"book": "Haggai",
+"start": "1:15",
+"end": "2:9",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Zechariah",
+"start": "9:9",
+"end": "9:12",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Malachi",
+"start": "3:1",
+"end": "3:4",
+"days": [
+"A Epiphany",
+"B Epiphany",
+"C Advent",
+"C Epiphany"
+]
+},
+{
+"book": "Malachi",
+"start": "4:1",
+"end": "4:2",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "10:24",
+"end": "10:39",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "10:40",
+"end": "10:42",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "10:9",
+"end": "10:23",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "11:16",
+"end": "11:19",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "11:2",
+"end": "11:11",
+"days": [
+"A Advent"
+]
+},
+{
+"book": "Matthew",
+"start": "11:25",
+"end": "11:30",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "13:1",
+"end": "13:9",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "13:18",
+"end": "13:23",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "13:24",
+"end": "13:30",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "13:31",
+"end": "13:33",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "13:36",
+"end": "13:43",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "13:44",
+"end": "13:52",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "14:13",
+"end": "14:21",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "14:22",
+"end": "14:33",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "15:10",
+"end": "15:20",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "15:21",
+"end": "15:28",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "16:13",
+"end": "16:20",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "16:21",
+"end": "16:28",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "17:1",
+"end": "17:9",
+"days": [
+"A Epiphany",
+"A Lent"
+]
+},
+{
+"book": "Matthew",
+"start": "18:15",
+"end": "18:20",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "18:21",
+"end": "18:35",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "1:18",
+"end": "1:25",
+"days": [
+"A Advent"
+]
+},
+{
+"book": "Matthew",
+"start": "20:1",
+"end": "20:16",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "21:1",
+"end": "21:11",
+"days": [
+"A Lent"
+]
+},
+{
+"book": "Matthew",
+"start": "21:23",
+"end": "21:32",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "21:33",
+"end": "21:46",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "22:1",
+"end": "22:14",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "22:15",
+"end": "22:22",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "22:34",
+"end": "22:46",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "23:1",
+"end": "23:12",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "24:36",
+"end": "24:44",
+"days": [
+"A Advent"
+]
+},
+{
+"book": "Matthew",
+"start": "25:1",
+"end": "25:13",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "25:14",
+"end": "25:30",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "25:31",
+"end": "25:46",
+"days": [
+"A Christmas",
+"A Season after Pentecost",
+"B Christmas",
+"C Christmas"
+]
+},
+{
+"book": "Matthew",
+"start": "26:14",
+"end": "27:66",
+"days": [
+"A Lent"
+]
+},
+{
+"book": "Matthew",
+"start": "27:11",
+"end": "27:54",
+"days": [
+"A Lent"
+]
+},
+{
+"book": "Matthew",
+"start": "27:57",
+"end": "27:66",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "Matthew",
+"start": "28:1",
+"end": "28:10",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "Matthew",
+"start": "28:16",
+"end": "28:20",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "2:1",
+"end": "2:12",
+"days": [
+"A Epiphany",
+"B Epiphany",
+"C Epiphany"
+]
+},
+{
+"book": "Matthew",
+"start": "2:13",
+"end": "2:23",
+"days": [
+"A Christmas"
+]
+},
+{
+"book": "Matthew",
+"start": "3:1",
+"end": "3:12",
+"days": [
+"A Advent"
+]
+},
+{
+"book": "Matthew",
+"start": "3:13",
+"end": "3:17",
+"days": [
+"A Epiphany"
+]
+},
+{
+"book": "Matthew",
+"start": "4:1",
+"end": "4:11",
+"days": [
+"A Lent"
+]
+},
+{
+"book": "Matthew",
+"start": "4:12",
+"end": "4:23",
+"days": [
+"A Epiphany"
+]
+},
+{
+"book": "Matthew",
+"start": "5:1",
+"end": "5:12",
+"days": [
+"A Epiphany",
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "5:13",
+"end": "5:20",
+"days": [
+"A Epiphany"
+]
+},
+{
+"book": "Matthew",
+"start": "5:21",
+"end": "5:37",
+"days": [
+"A Epiphany"
+]
+},
+{
+"book": "Matthew",
+"start": "5:38",
+"end": "5:48",
+"days": [
+"A Epiphany"
+]
+},
+{
+"book": "Matthew",
+"start": "6:1",
+"end": "6:6",
+"days": [
+"A Lent",
+"B Lent",
+"C Lent"
+]
+},
+{
+"book": "Matthew",
+"start": "6:16",
+"end": "6:21",
+"days": [
+"A Lent",
+"B Lent",
+"C Lent"
+]
+},
+{
+"book": "Matthew",
+"start": "6:24",
+"end": "6:34",
+"days": [
+"A Epiphany",
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "6:25",
+"end": "6:33",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "7:21",
+"end": "7:29",
+"days": [
+"A Epiphany",
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "9:18",
+"end": "9:26",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "9:35",
+"end": "10:8",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Matthew",
+"start": "9:9",
+"end": "9:13",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "10:17",
+"end": "10:31",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "10:2",
+"end": "10:16",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "10:35",
+"end": "10:45",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "10:46",
+"end": "10:52",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "11:1",
+"end": "11:11",
+"days": [
+"B Lent"
+]
+},
+{
+"book": "Mark",
+"start": "12:28",
+"end": "12:34",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "12:38",
+"end": "12:44",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "13:1",
+"end": "13:8",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "13:24",
+"end": "13:37",
+"days": [
+"B Advent"
+]
+},
+{
+"book": "Mark",
+"start": "14:1",
+"end": "15:47",
+"days": [
+"B Lent"
+]
+},
+{
+"book": "Mark",
+"start": "15:1",
+"end": "15:39",
+"days": [
+"B Lent"
+]
+},
+{
+"book": "Mark",
+"start": "15:40",
+"end": "15:47",
+"days": [
+"B Lent"
+]
+},
+{
+"book": "Mark",
+"start": "16:1",
+"end": "16:8",
+"days": [
+"B Easter"
+]
+},
+{
+"book": "Mark",
+"start": "1:1",
+"end": "1:8",
+"days": [
+"B Advent"
+]
+},
+{
+"book": "Mark",
+"start": "1:14",
+"end": "1:20",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "Mark",
+"start": "1:21",
+"end": "1:28",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "Mark",
+"start": "1:29",
+"end": "1:39",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "Mark",
+"start": "1:4",
+"end": "1:11",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "Mark",
+"start": "1:40",
+"end": "1:45",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "Mark",
+"start": "1:9",
+"end": "1:15",
+"days": [
+"B Lent"
+]
+},
+{
+"book": "Mark",
+"start": "2:1",
+"end": "2:12",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "Mark",
+"start": "2:13",
+"end": "2:22",
+"days": [
+"B Epiphany",
+"B Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "2:23",
+"end": "3:6",
+"days": [
+"B Epiphany",
+"B Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "3:20",
+"end": "3:35",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "4:26",
+"end": "4:34",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "4:35",
+"end": "4:41",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "5:21",
+"end": "5:43",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "6:1",
+"end": "6:13",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "6:14",
+"end": "6:29",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "6:30",
+"end": "6:34",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "6:53",
+"end": "6:56",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "7:1",
+"end": "7:8",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "7:14",
+"end": "7:15",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "7:21",
+"end": "7:23",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "7:24",
+"end": "7:37",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "8:27",
+"end": "8:38",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "8:31",
+"end": "8:38",
+"days": [
+"B Lent"
+]
+},
+{
+"book": "Mark",
+"start": "9:2",
+"end": "9:9",
+"days": [
+"B Epiphany",
+"B Lent"
+]
+},
+{
+"book": "Mark",
+"start": "9:30",
+"end": "9:37",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Mark",
+"start": "9:38",
+"end": "9:50",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "10:1",
+"end": "10:11",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "10:16",
+"end": "10:20",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "10:25",
+"end": "10:37",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "10:38",
+"end": "10:42",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "11:1",
+"end": "11:13",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "12:13",
+"end": "12:21",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "12:32",
+"end": "12:40",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "12:49",
+"end": "12:56",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "13:1",
+"end": "13:9",
+"days": [
+"C Lent"
+]
+},
+{
+"book": "Luke",
+"start": "13:10",
+"end": "13:17",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "13:31",
+"end": "13:35",
+"days": [
+"C Lent"
+]
+},
+{
+"book": "Luke",
+"start": "14:1",
+"end": "14:1",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "14:25",
+"end": "14:33",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "14:7",
+"end": "14:14",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "15:1",
+"end": "15:3",
+"days": [
+"C Lent"
+]
+},
+{
+"book": "Luke",
+"start": "15:1",
+"end": "15:10",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "15:11",
+"end": "15:32",
+"days": [
+"C Lent"
+]
+},
+{
+"book": "Luke",
+"start": "16:1",
+"end": "16:13",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "16:19",
+"end": "16:31",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "17:11",
+"end": "17:19",
+"days": [
+"A Season after Pentecost",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "17:5",
+"end": "17:10",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "18:1",
+"end": "18:8",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "18:9",
+"end": "18:14",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "19:1",
+"end": "19:10",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "19:28",
+"end": "19:40",
+"days": [
+"C Lent"
+]
+},
+{
+"book": "Luke",
+"start": "1:26",
+"end": "1:38",
+"days": [
+"A Lent",
+"B Advent",
+"B Lent",
+"B Easter",
+"C Lent",
+"C Easter"
+]
+},
+{
+"book": "Luke",
+"start": "1:39",
+"end": "1:57",
+"days": [
+"A Season after Pentecost",
+"B Season after Pentecost",
+"C Easter",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "1:39",
+"end": "1:45",
+"days": [
+"C Advent"
+]
+},
+{
+"book": "Luke",
+"start": "1:46",
+"end": "1:55",
+"days": [
+"A Advent",
+"B Advent",
+"C Advent"
+]
+},
+{
+"book": "Luke",
+"start": "1:68",
+"end": "1:79",
+"days": [
+"C Advent",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "20:27",
+"end": "20:38",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "21:25",
+"end": "21:36",
+"days": [
+"C Advent"
+]
+},
+{
+"book": "Luke",
+"start": "21:5",
+"end": "21:19",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "22:14",
+"end": "23:56",
+"days": [
+"C Lent"
+]
+},
+{
+"book": "Luke",
+"start": "23:1",
+"end": "23:49",
+"days": [
+"C Lent"
+]
+},
+{
+"book": "Luke",
+"start": "23:33",
+"end": "23:43",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "24:1",
+"end": "24:12",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "Luke",
+"start": "24:13",
+"end": "24:35",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "Luke",
+"start": "24:13",
+"end": "24:49",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Luke",
+"start": "24:36",
+"end": "24:48",
+"days": [
+"B Easter"
+]
+},
+{
+"book": "Luke",
+"start": "24:44",
+"end": "24:53",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Luke",
+"start": "2:1",
+"end": "2:7",
+"days": [
+"A Christmas",
+"B Christmas",
+"C Christmas"
+]
+},
+{
+"book": "Luke",
+"start": "2:1",
+"end": "2:14",
+"days": [
+"A Christmas",
+"B Christmas",
+"C Christmas"
+]
+},
+{
+"book": "Luke",
+"start": "2:15",
+"end": "2:20",
+"days": [
+"A Christmas",
+"B Christmas",
+"C Christmas"
+]
+},
+{
+"book": "Luke",
+"start": "2:15",
+"end": "2:21",
+"days": [
+"A Christmas",
+"B Christmas",
+"C Christmas"
+]
+},
+{
+"book": "Luke",
+"start": "2:22",
+"end": "2:40",
+"days": [
+"A Epiphany",
+"B Christmas",
+"B Epiphany",
+"C Epiphany"
+]
+},
+{
+"book": "Luke",
+"start": "2:41",
+"end": "2:52",
+"days": [
+"C Christmas"
+]
+},
+{
+"book": "Luke",
+"start": "2:8",
+"end": "2:20",
+"days": [
+"A Christmas",
+"B Christmas",
+"C Christmas"
+]
+},
+{
+"book": "Luke",
+"start": "3:1",
+"end": "3:6",
+"days": [
+"C Advent"
+]
+},
+{
+"book": "Luke",
+"start": "3:15",
+"end": "3:17",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "Luke",
+"start": "3:21",
+"end": "3:22",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "Luke",
+"start": "3:7",
+"end": "3:18",
+"days": [
+"C Advent"
+]
+},
+{
+"book": "Luke",
+"start": "4:1",
+"end": "4:13",
+"days": [
+"C Lent"
+]
+},
+{
+"book": "Luke",
+"start": "4:14",
+"end": "4:21",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "Luke",
+"start": "4:21",
+"end": "4:30",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "Luke",
+"start": "5:1",
+"end": "5:11",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "Luke",
+"start": "6:17",
+"end": "6:26",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "Luke",
+"start": "6:20",
+"end": "6:31",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "6:27",
+"end": "6:38",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "Luke",
+"start": "6:39",
+"end": "6:49",
+"days": [
+"C Epiphany",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "7:1",
+"end": "7:10",
+"days": [
+"C Epiphany",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "7:11",
+"end": "7:17",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "7:36",
+"end": "8:3",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "8:26",
+"end": "8:39",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Luke",
+"start": "9:28",
+"end": "9:36",
+"days": [
+"C Epiphany",
+"C Lent"
+]
+},
+{
+"book": "Luke",
+"start": "9:37",
+"end": "9:43",
+"days": [
+"C Epiphany",
+"C Lent"
+]
+},
+{
+"book": "Luke",
+"start": "9:51",
+"end": "9:62",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "John",
+"start": "10:1",
+"end": "10:10",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "John",
+"start": "10:11",
+"end": "10:18",
+"days": [
+"B Easter"
+]
+},
+{
+"book": "John",
+"start": "10:22",
+"end": "10:30",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "John",
+"start": "11:1",
+"end": "11:45",
+"days": [
+"A Lent"
+]
+},
+{
+"book": "John",
+"start": "11:32",
+"end": "11:44",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "John",
+"start": "12:1",
+"end": "12:11",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "John",
+"start": "12:1",
+"end": "12:8",
+"days": [
+"C Lent"
+]
+},
+{
+"book": "John",
+"start": "12:12",
+"end": "12:16",
+"days": [
+"B Lent"
+]
+},
+{
+"book": "John",
+"start": "12:20",
+"end": "12:36",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "John",
+"start": "12:20",
+"end": "12:33",
+"days": [
+"B Lent"
+]
+},
+{
+"book": "John",
+"start": "13:1",
+"end": "13:17",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "John",
+"start": "13:21",
+"end": "13:32",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "John",
+"start": "13:31",
+"end": "13:35",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week",
+"C Easter"
+]
+},
+{
+"book": "John",
+"start": "14:1",
+"end": "14:14",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "John",
+"start": "14:15",
+"end": "14:21",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "John",
+"start": "14:23",
+"end": "14:29",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "John",
+"start": "14:25",
+"end": "14:27",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "John",
+"start": "14:8",
+"end": "14:17",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "John",
+"start": "15:1",
+"end": "15:8",
+"days": [
+"B Easter"
+]
+},
+{
+"book": "John",
+"start": "15:26",
+"end": "15:27",
+"days": [
+"B Easter"
+]
+},
+{
+"book": "John",
+"start": "15:9",
+"end": "15:17",
+"days": [
+"B Easter"
+]
+},
+{
+"book": "John",
+"start": "16:12",
+"end": "16:15",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "John",
+"start": "16:4",
+"end": "16:15",
+"days": [
+"B Easter"
+]
+},
+{
+"book": "John",
+"start": "17:1",
+"end": "17:11",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "John",
+"start": "17:20",
+"end": "17:26",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "John",
+"start": "17:6",
+"end": "17:19",
+"days": [
+"B Easter"
+]
+},
+{
+"book": "John",
+"start": "18:1",
+"end": "19:42",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "John",
+"start": "18:33",
+"end": "18:37",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "John",
+"start": "19:38",
+"end": "19:42",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "John",
+"start": "1:1",
+"end": "1:9",
+"days": [
+"A Christmas",
+"B Christmas",
+"C Christmas"
+]
+},
+{
+"book": "John",
+"start": "1:1",
+"end": "1:14",
+"days": [
+"A Christmas",
+"B Christmas",
+"C Christmas"
+]
+},
+{
+"book": "John",
+"start": "1:10",
+"end": "1:18",
+"days": [
+"A Christmas",
+"B Christmas",
+"C Christmas"
+]
+},
+{
+"book": "John",
+"start": "1:19",
+"end": "1:28",
+"days": [
+"B Advent"
+]
+},
+{
+"book": "John",
+"start": "1:29",
+"end": "1:42",
+"days": [
+"A Epiphany"
+]
+},
+{
+"book": "John",
+"start": "1:43",
+"end": "1:51",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "John",
+"start": "1:6",
+"end": "1:8",
+"days": [
+"B Advent"
+]
+},
+{
+"book": "John",
+"start": "20:1",
+"end": "20:18",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "John",
+"start": "20:19",
+"end": "20:23",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "John",
+"start": "20:19",
+"end": "20:31",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "John",
+"start": "21:1",
+"end": "21:19",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "John",
+"start": "2:1",
+"end": "2:11",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "John",
+"start": "2:13",
+"end": "2:22",
+"days": [
+"B Lent"
+]
+},
+{
+"book": "John",
+"start": "3:1",
+"end": "3:17",
+"days": [
+"A Lent",
+"B Season after Pentecost"
+]
+},
+{
+"book": "John",
+"start": "3:13",
+"end": "3:17",
+"days": [
+"A Season after Pentecost",
+"B Season after Pentecost",
+"C Season after Pentecost"
+]
+},
+{
+"book": "John",
+"start": "3:14",
+"end": "3:21",
+"days": [
+"B Lent"
+]
+},
+{
+"book": "John",
+"start": "4:5",
+"end": "4:42",
+"days": [
+"A Lent"
+]
+},
+{
+"book": "John",
+"start": "5:1",
+"end": "5:9",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "John",
+"start": "6:1",
+"end": "6:21",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "John",
+"start": "6:24",
+"end": "6:35",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "John",
+"start": "6:25",
+"end": "6:35",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "John",
+"start": "6:35",
+"end": "6:35",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "John",
+"start": "6:41",
+"end": "6:51",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "John",
+"start": "6:51",
+"end": "6:58",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "John",
+"start": "6:56",
+"end": "6:69",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "John",
+"start": "7:37",
+"end": "7:39",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "John",
+"start": "9:1",
+"end": "9:41",
+"days": [
+"A Lent"
+]
+},
+{
+"book": "Acts",
+"start": "10:34",
+"end": "10:43",
+"days": [
+"A Epiphany",
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Acts",
+"start": "10:44",
+"end": "10:48",
+"days": [
+"B Easter"
+]
+},
+{
+"book": "Acts",
+"start": "11:1",
+"end": "11:18",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "Acts",
+"start": "16:16",
+"end": "16:34",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "Acts",
+"start": "16:9",
+"end": "16:15",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "Acts",
+"start": "17:22",
+"end": "17:31",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "Acts",
+"start": "19:1",
+"end": "19:7",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "Acts",
+"start": "1:1",
+"end": "1:11",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Acts",
+"start": "1:15",
+"end": "1:17",
+"days": [
+"B Easter"
+]
+},
+{
+"book": "Acts",
+"start": "1:21",
+"end": "1:26",
+"days": [
+"B Easter"
+]
+},
+{
+"book": "Acts",
+"start": "1:6",
+"end": "1:14",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "Acts",
+"start": "2:1",
+"end": "2:21",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Acts",
+"start": "2:14",
+"end": "2:14",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "Acts",
+"start": "2:22",
+"end": "2:32",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "Acts",
+"start": "2:36",
+"end": "2:41",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "Acts",
+"start": "2:42",
+"end": "2:47",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "Acts",
+"start": "3:12",
+"end": "3:19",
+"days": [
+"B Easter"
+]
+},
+{
+"book": "Acts",
+"start": "4:32",
+"end": "4:35",
+"days": [
+"B Easter"
+]
+},
+{
+"book": "Acts",
+"start": "4:5",
+"end": "4:12",
+"days": [
+"B Easter"
+]
+},
+{
+"book": "Acts",
+"start": "5:27",
+"end": "5:32",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "Acts",
+"start": "7:55",
+"end": "7:60",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "Acts",
+"start": "8:14",
+"end": "8:17",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "Acts",
+"start": "8:26",
+"end": "8:40",
+"days": [
+"B Easter"
+]
+},
+{
+"book": "Acts",
+"start": "9:1",
+"end": "9:6",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "Acts",
+"start": "9:36",
+"end": "9:43",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "Acts",
+"start": "9:7",
+"end": "9:20",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "Romans",
+"start": "10:5",
+"end": "10:15",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Romans",
+"start": "10:8",
+"end": "10:13",
+"days": [
+"C Lent"
+]
+},
+{
+"book": "Romans",
+"start": "11:1",
+"end": "11:2",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Romans",
+"start": "11:29",
+"end": "11:32",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Romans",
+"start": "12:1",
+"end": "12:8",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Romans",
+"start": "12:9",
+"end": "12:16",
+"days": [
+"A Season after Pentecost",
+"B Season after Pentecost",
+"C Easter",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Romans",
+"start": "12:9",
+"end": "12:21",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Romans",
+"start": "13:11",
+"end": "13:14",
+"days": [
+"A Advent"
+]
+},
+{
+"book": "Romans",
+"start": "13:8",
+"end": "13:14",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Romans",
+"start": "14:1",
+"end": "14:12",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Romans",
+"start": "15:4",
+"end": "15:13",
+"days": [
+"A Advent"
+]
+},
+{
+"book": "Romans",
+"start": "16:25",
+"end": "16:27",
+"days": [
+"B Advent"
+]
+},
+{
+"book": "Romans",
+"start": "1:1",
+"end": "1:7",
+"days": [
+"A Advent"
+]
+},
+{
+"book": "Romans",
+"start": "1:16",
+"end": "1:17",
+"days": [
+"A Season after Pentecost",
+"A Epiphany"
+]
+},
+{
+"book": "Romans",
+"start": "3:22",
+"end": "3:28",
+"days": [
+"A Season after Pentecost",
+"A Epiphany"
+]
+},
+{
+"book": "Romans",
+"start": "3:29",
+"end": "3:31",
+"days": [
+"A Season after Pentecost",
+"A Epiphany"
+]
+},
+{
+"book": "Romans",
+"start": "4:1",
+"end": "4:5",
+"days": [
+"A Lent"
+]
+},
+{
+"book": "Romans",
+"start": "4:13",
+"end": "4:17",
+"days": [
+"A Lent"
+]
+},
+{
+"book": "Romans",
+"start": "4:13",
+"end": "4:25",
+"days": [
+"A Season after Pentecost",
+"B Lent"
+]
+},
+{
+"book": "Romans",
+"start": "5:1",
+"end": "5:8",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Romans",
+"start": "5:1",
+"end": "5:11",
+"days": [
+"A Lent"
+]
+},
+{
+"book": "Romans",
+"start": "5:1",
+"end": "5:5",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Romans",
+"start": "5:12",
+"end": "5:19",
+"days": [
+"A Lent"
+]
+},
+{
+"book": "Romans",
+"start": "6:1",
+"end": "6:11",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Romans",
+"start": "6:12",
+"end": "6:23",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Romans",
+"start": "6:3",
+"end": "6:11",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Romans",
+"start": "7:15",
+"end": "7:25",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Romans",
+"start": "8:1",
+"end": "8:11",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Romans",
+"start": "8:12",
+"end": "8:25",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Romans",
+"start": "8:12",
+"end": "8:17",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Romans",
+"start": "8:14",
+"end": "8:17",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "Romans",
+"start": "8:22",
+"end": "8:27",
+"days": [
+"B Easter"
+]
+},
+{
+"book": "Romans",
+"start": "8:26",
+"end": "8:39",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Romans",
+"start": "8:6",
+"end": "8:11",
+"days": [
+"A Lent"
+]
+},
+{
+"book": "Romans",
+"start": "9:1",
+"end": "9:5",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "10:1",
+"end": "10:13",
+"days": [
+"C Lent"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "11:23",
+"end": "11:26",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "12:1",
+"end": "12:11",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "12:12",
+"end": "12:31",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "12:3",
+"end": "12:13",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "13:1",
+"end": "13:13",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "15:1",
+"end": "15:11",
+"days": [
+"B Easter",
+"C Epiphany"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "15:12",
+"end": "15:20",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "15:19",
+"end": "15:26",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "15:35",
+"end": "15:38",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "15:42",
+"end": "15:50",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "15:51",
+"end": "15:58",
+"days": [
+"C Epiphany",
+"C Season after Pentecost"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "1:1",
+"end": "1:9",
+"days": [
+"A Epiphany"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "1:10",
+"end": "1:18",
+"days": [
+"A Epiphany"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "1:18",
+"end": "1:24",
+"days": [
+"A Season after Pentecost",
+"B Season after Pentecost",
+"C Season after Pentecost"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "1:18",
+"end": "1:31",
+"days": [
+"A Epiphany",
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "1:18",
+"end": "1:25",
+"days": [
+"B Lent"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "1:3",
+"end": "1:9",
+"days": [
+"B Advent"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "2:1",
+"end": "2:12",
+"days": [
+"A Epiphany"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "2:13",
+"end": "2:16",
+"days": [
+"A Epiphany"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "3:1",
+"end": "3:9",
+"days": [
+"A Epiphany"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "3:10",
+"end": "3:11",
+"days": [
+"A Epiphany"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "3:16",
+"end": "3:23",
+"days": [
+"A Epiphany"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "4:1",
+"end": "4:5",
+"days": [
+"A Epiphany",
+"A Season after Pentecost"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "5:6",
+"end": "5:8",
+"days": [
+"A Easter",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "6:12",
+"end": "6:20",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "7:29",
+"end": "7:31",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "8:1",
+"end": "8:13",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "9:16",
+"end": "9:23",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "1 Corinthians",
+"start": "9:24",
+"end": "9:27",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "2 Corinthians",
+"start": "12:2",
+"end": "12:10",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Corinthians",
+"start": "13:11",
+"end": "13:13",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "2 Corinthians",
+"start": "1:18",
+"end": "1:22",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "2 Corinthians",
+"start": "3:1",
+"end": "3:6",
+"days": [
+"B Epiphany",
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Corinthians",
+"start": "3:12",
+"end": "4:2",
+"days": [
+"C Epiphany"
+]
+},
+{
+"book": "2 Corinthians",
+"start": "4:13",
+"end": "5:1",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Corinthians",
+"start": "4:3",
+"end": "4:6",
+"days": [
+"B Epiphany"
+]
+},
+{
+"book": "2 Corinthians",
+"start": "4:5",
+"end": "4:12",
+"days": [
+"B Epiphany",
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Corinthians",
+"start": "5:11",
+"end": "5:13",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Corinthians",
+"start": "5:14",
+"end": "5:17",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Corinthians",
+"start": "5:16",
+"end": "5:21",
+"days": [
+"C Lent"
+]
+},
+{
+"book": "2 Corinthians",
+"start": "5:20",
+"end": "6:10",
+"days": [
+"A Lent",
+"B Lent",
+"C Lent"
+]
+},
+{
+"book": "2 Corinthians",
+"start": "5:6",
+"end": "5:10",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Corinthians",
+"start": "6:1",
+"end": "6:13",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Corinthians",
+"start": "8:7",
+"end": "8:15",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "2 Corinthians",
+"start": "9:6",
+"end": "9:15",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Galatians",
+"start": "1:1",
+"end": "1:12",
+"days": [
+"C Epiphany",
+"C Season after Pentecost"
+]
+},
+{
+"book": "Galatians",
+"start": "1:11",
+"end": "1:24",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Galatians",
+"start": "2:15",
+"end": "2:21",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Galatians",
+"start": "3:23",
+"end": "3:29",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Galatians",
+"start": "4:4",
+"end": "4:7",
+"days": [
+"A Christmas",
+"B Christmas",
+"C Christmas"
+]
+},
+{
+"book": "Galatians",
+"start": "5:1",
+"end": "5:1",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Galatians",
+"start": "5:13",
+"end": "5:25",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Galatians",
+"start": "6:1",
+"end": "6:6",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Galatians",
+"start": "6:7",
+"end": "6:16",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Ephesians",
+"start": "1:11",
+"end": "1:23",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Ephesians",
+"start": "1:15",
+"end": "1:23",
+"days": [
+"A Easter",
+"A Season after Pentecost",
+"B Easter",
+"C Easter"
+]
+},
+{
+"book": "Ephesians",
+"start": "1:3",
+"end": "1:14",
+"days": [
+"A Christmas",
+"B Christmas",
+"B Season after Pentecost",
+"C Christmas"
+]
+},
+{
+"book": "Ephesians",
+"start": "2:1",
+"end": "2:10",
+"days": [
+"B Lent"
+]
+},
+{
+"book": "Ephesians",
+"start": "2:11",
+"end": "2:22",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Ephesians",
+"start": "3:1",
+"end": "3:12",
+"days": [
+"A Epiphany",
+"B Epiphany",
+"C Epiphany"
+]
+},
+{
+"book": "Ephesians",
+"start": "3:14",
+"end": "3:21",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Ephesians",
+"start": "4:1",
+"end": "4:16",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Ephesians",
+"start": "4:25",
+"end": "5:2",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Ephesians",
+"start": "5:15",
+"end": "5:20",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Ephesians",
+"start": "5:8",
+"end": "5:14",
+"days": [
+"A Lent"
+]
+},
+{
+"book": "Ephesians",
+"start": "6:10",
+"end": "6:20",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Philippians",
+"start": "1:21",
+"end": "1:30",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Philippians",
+"start": "1:3",
+"end": "1:11",
+"days": [
+"C Advent"
+]
+},
+{
+"book": "Philippians",
+"start": "2:1",
+"end": "2:13",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Philippians",
+"start": "2:5",
+"end": "2:11",
+"days": [
+"A Christmas",
+"A Lent",
+"B Christmas",
+"B Lent",
+"C Christmas",
+"C Lent"
+]
+},
+{
+"book": "Philippians",
+"start": "3:17",
+"end": "4:1",
+"days": [
+"C Lent"
+]
+},
+{
+"book": "Philippians",
+"start": "3:4",
+"end": "3:14",
+"days": [
+"A Season after Pentecost",
+"C Lent"
+]
+},
+{
+"book": "Philippians",
+"start": "4:1",
+"end": "4:9",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "Philippians",
+"start": "4:4",
+"end": "4:7",
+"days": [
+"C Advent"
+]
+},
+{
+"book": "Philippians",
+"start": "4:4",
+"end": "4:9",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Colossians",
+"start": "1:1",
+"end": "1:14",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Colossians",
+"start": "1:11",
+"end": "1:20",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Colossians",
+"start": "1:15",
+"end": "1:28",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Colossians",
+"start": "2:16",
+"end": "2:19",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Colossians",
+"start": "2:6",
+"end": "2:15",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Colossians",
+"start": "3:1",
+"end": "3:4",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "Colossians",
+"start": "3:1",
+"end": "3:11",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Colossians",
+"start": "3:12",
+"end": "3:17",
+"days": [
+"C Christmas"
+]
+},
+{
+"book": "1 Thessalonians",
+"start": "1:1",
+"end": "1:10",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "1 Thessalonians",
+"start": "2:1",
+"end": "2:8",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "1 Thessalonians",
+"start": "2:9",
+"end": "2:13",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "1 Thessalonians",
+"start": "3:9",
+"end": "3:13",
+"days": [
+"C Advent"
+]
+},
+{
+"book": "1 Thessalonians",
+"start": "4:13",
+"end": "4:18",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "1 Thessalonians",
+"start": "5:1",
+"end": "5:11",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "1 Thessalonians",
+"start": "5:16",
+"end": "5:24",
+"days": [
+"B Advent"
+]
+},
+{
+"book": "2 Thessalonians",
+"start": "1:1",
+"end": "1:4",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "2 Thessalonians",
+"start": "1:11",
+"end": "1:12",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "2 Thessalonians",
+"start": "2:1",
+"end": "2:5",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "2 Thessalonians",
+"start": "2:13",
+"end": "2:17",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "2 Thessalonians",
+"start": "3:6",
+"end": "3:13",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "1 Timothy",
+"start": "1:12",
+"end": "1:17",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "1 Timothy",
+"start": "2:1",
+"end": "2:7",
+"days": [
+"B Season after Pentecost",
+"C Season after Pentecost"
+]
+},
+{
+"book": "1 Timothy",
+"start": "6:6",
+"end": "6:19",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "2 Timothy",
+"start": "1:1",
+"end": "1:14",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "2 Timothy",
+"start": "2:8",
+"end": "2:15",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "2 Timothy",
+"start": "3:14",
+"end": "4:5",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "2 Timothy",
+"start": "4:16",
+"end": "4:18",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "2 Timothy",
+"start": "4:6",
+"end": "4:8",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Titus",
+"start": "2:11",
+"end": "2:14",
+"days": [
+"A Christmas",
+"B Christmas",
+"C Christmas"
+]
+},
+{
+"book": "Titus",
+"start": "3:4",
+"end": "3:7",
+"days": [
+"A Christmas",
+"B Christmas",
+"C Christmas"
+]
+},
+{
+"book": "Philemon",
+"start": "1:1",
+"end": "1:21",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Hebrews",
+"start": "10:11",
+"end": "10:14",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Hebrews",
+"start": "10:15",
+"end": "10:18",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Hebrews",
+"start": "10:16",
+"end": "10:25",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "Hebrews",
+"start": "10:19",
+"end": "10:25",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Hebrews",
+"start": "10:4",
+"end": "10:10",
+"days": [
+"A Lent",
+"B Lent",
+"B Easter",
+"C Lent",
+"C Easter"
+]
+},
+{
+"book": "Hebrews",
+"start": "10:5",
+"end": "10:10",
+"days": [
+"C Advent"
+]
+},
+{
+"book": "Hebrews",
+"start": "11:1",
+"end": "11:3",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Hebrews",
+"start": "11:29",
+"end": "12:2",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Hebrews",
+"start": "11:8",
+"end": "11:16",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Hebrews",
+"start": "12:1",
+"end": "12:3",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "Hebrews",
+"start": "12:18",
+"end": "12:29",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Hebrews",
+"start": "13:1",
+"end": "13:8",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Hebrews",
+"start": "13:15",
+"end": "13:16",
+"days": [
+"C Season after Pentecost"
+]
+},
+{
+"book": "Hebrews",
+"start": "1:1",
+"end": "1:4",
+"days": [
+"A Christmas",
+"B Christmas",
+"B Season after Pentecost",
+"C Christmas"
+]
+},
+{
+"book": "Hebrews",
+"start": "1:5",
+"end": "1:12",
+"days": [
+"A Christmas",
+"B Christmas",
+"C Christmas"
+]
+},
+{
+"book": "Hebrews",
+"start": "2:10",
+"end": "2:18",
+"days": [
+"A Christmas"
+]
+},
+{
+"book": "Hebrews",
+"start": "2:14",
+"end": "2:18",
+"days": [
+"A Epiphany",
+"B Epiphany",
+"C Epiphany"
+]
+},
+{
+"book": "Hebrews",
+"start": "2:5",
+"end": "2:12",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Hebrews",
+"start": "4:12",
+"end": "4:16",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Hebrews",
+"start": "4:14",
+"end": "4:16",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "Hebrews",
+"start": "5:1",
+"end": "5:10",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Hebrews",
+"start": "5:5",
+"end": "5:10",
+"days": [
+"B Lent"
+]
+},
+{
+"book": "Hebrews",
+"start": "5:7",
+"end": "5:9",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "Hebrews",
+"start": "7:23",
+"end": "7:28",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Hebrews",
+"start": "9:11",
+"end": "9:15",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "Hebrews",
+"start": "9:11",
+"end": "9:14",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "Hebrews",
+"start": "9:24",
+"end": "9:28",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "James",
+"start": "1:17",
+"end": "1:27",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "James",
+"start": "2:1",
+"end": "2:10",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "James",
+"start": "2:11",
+"end": "2:13",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "James",
+"start": "2:14",
+"end": "2:17",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "James",
+"start": "3:1",
+"end": "3:12",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "James",
+"start": "5:13",
+"end": "5:20",
+"days": [
+"B Season after Pentecost"
+]
+},
+{
+"book": "James",
+"start": "5:7",
+"end": "5:10",
+"days": [
+"A Advent"
+]
+},
+{
+"book": "1 Peter",
+"start": "1:17",
+"end": "1:23",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "1 Peter",
+"start": "1:3",
+"end": "1:9",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "1 Peter",
+"start": "2:19",
+"end": "2:25",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "1 Peter",
+"start": "2:2",
+"end": "2:10",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "1 Peter",
+"start": "3:13",
+"end": "3:22",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "1 Peter",
+"start": "3:18",
+"end": "3:22",
+"days": [
+"B Lent"
+]
+},
+{
+"book": "1 Peter",
+"start": "4:1",
+"end": "4:8",
+"days": [
+"A Holy Week",
+"B Holy Week",
+"C Holy Week"
+]
+},
+{
+"book": "1 Peter",
+"start": "4:12",
+"end": "4:14",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "1 Peter",
+"start": "5:6",
+"end": "5:11",
+"days": [
+"A Easter"
+]
+},
+{
+"book": "2 Peter",
+"start": "1:16",
+"end": "1:21",
+"days": [
+"A Epiphany"
+]
+},
+{
+"book": "2 Peter",
+"start": "3:8",
+"end": "3:15",
+"days": [
+"B Advent"
+]
+},
+{
+"book": "1 John",
+"start": "1:1",
+"end": "2:2",
+"days": [
+"B Easter"
+]
+},
+{
+"book": "1 John",
+"start": "3:1",
+"end": "3:3",
+"days": [
+"A Season after Pentecost"
+]
+},
+{
+"book": "1 John",
+"start": "3:1",
+"end": "3:7",
+"days": [
+"B Easter"
+]
+},
+{
+"book": "1 John",
+"start": "3:16",
+"end": "3:24",
+"days": [
+"B Easter"
+]
+},
+{
+"book": "1 John",
+"start": "4:7",
+"end": "4:21",
+"days": [
+"B Easter"
+]
+},
+{
+"book": "1 John",
+"start": "5:1",
+"end": "5:6",
+"days": [
+"B Easter"
+]
+},
+{
+"book": "1 John",
+"start": "5:9",
+"end": "5:13",
+"days": [
+"B Easter"
+]
+},
+{
+"book": "Revelation",
+"start": "1:4",
+"end": "1:8",
+"days": [
+"B Season after Pentecost",
+"C Easter"
+]
+},
+{
+"book": "Revelation",
+"start": "21:1",
+"end": "21:6",
+"days": [
+"A Christmas",
+"B Christmas",
+"B Season after Pentecost",
+"C Easter",
+"C Christmas"
+]
+},
+{
+"book": "Revelation",
+"start": "21:10",
+"end": "21:10",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "Revelation",
+"start": "21:22",
+"end": "22:5",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "Revelation",
+"start": "22:12",
+"end": "22:14",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "Revelation",
+"start": "22:16",
+"end": "22:17",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "Revelation",
+"start": "22:20",
+"end": "22:21",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "Revelation",
+"start": "5:11",
+"end": "5:14",
+"days": [
+"C Easter"
+]
+},
+{
+"book": "Revelation",
+"start": "7:9",
+"end": "7:17",
+"days": [
+"A Season after Pentecost",
+"C Easter"
+]
+}
+]
+}

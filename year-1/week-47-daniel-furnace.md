@@ -2,11 +2,11 @@
 **Theme:** Refusal to bow; God with the faithful in the fire.
 
 **Old Testament:** Daniel 3:1-30
-**Epistle:** 1 Peter 4:12-19 — do not be surprised at the fiery ordeal
-**Gospel:** Matthew 10:28-33 — do not fear those who kill the body (RCL uses this)
+**Epistle:** 1 Peter 4:15-19 — suffering as a Christian; entrust yourselves to a faithful Creator
+**Gospel:** Matthew 24:15-28 — the desolating sacrilege and the warning not to be led astray
 
-**RCL check:** Daniel 3 is used in some traditions but is not a core RCL Sunday reading in the main tracks. Clean enough.
+**RCL check:** Daniel 3:1-30: no verse overlap with the RCL (Years A, B, C). 1 Peter 4:15-19: no verse overlap with the RCL (Years A, B, C). Matthew 24:15-28: no verse overlap with the RCL (Years A, B, C).
 
 **Study angle:** The three refuse even if God does not deliver them. What does their “but if not” confession reveal about faith?
 
-**BibleGateway:** http://www.biblegateway.com/passage/?search=Daniel%203:1-30;%201%20Peter%204:12-19;%20Matthew%2010:28-33
+**BibleGateway:** https://www.biblegateway.com/passage/?search=Daniel%203:1-30;%201%20Peter%204:15-19;%20Matthew%2024:15-28
