@@ -2,12 +2,19 @@
 """Validate the alternate lectionary.
 
 Checks, for every week file in year-1/, year-2/, year-3/ (whichever exist):
-  1. Each of the OT, Epistle and Gospel readings is a continuous block of at least 5 verses.
-  2. The BibleGateway link lists exactly the same passages as the three reading lines.
-  3. No reading overlaps the Revised Common Lectionary (scripts/rcl_readings.json, from the
-     Vanderbilt Sunday/Special Days citation index, Years A, B and C), unless the week's
-     "RCL check" line flags it with the word "Overlap" and names that reading's reference.
-  4. No passage is used twice anywhere in the cycle: readings in different weeks (or slots)
+  1. Each of the Old Testament, New Testament and Gospel readings, and the optional
+     Apocrypha reading, is a continuous block of at least 5 verses.
+  2. The New Testament reading is not from a Gospel (Matthew, Mark, Luke, John); any other
+     New Testament book, including Acts and Revelation, is allowed. The old "Epistle" label fails.
+  3. An Apocrypha reading, if present, comes from an apocryphal/deuterocanonical book and is
+     placed after the Gospel.
+  4. The BibleGateway link is https, uses version=NRSVUE, and lists exactly the passages on the
+     reading lines, in order (all four when there is an Apocrypha reading).
+  5. No reading overlaps the Revised Common Lectionary (scripts/rcl_readings.json, from the
+     Vanderbilt Sunday/Special Days citation index, Years A, B and C, including its Wisdom,
+     Sirach and Baruch readings), unless the week's "RCL check" line flags it with the word
+     "Overlap" and names that reading's reference.
+  6. No passage is used twice anywhere in the cycle: readings in different weeks (or slots)
      may not share any verse.
 
 Usage:  python3 scripts/validate.py [repo_root]
@@ -29,9 +36,24 @@ with open(os.path.join(HERE, "rcl_readings.json"), encoding="utf-8") as f:
     RCL = json.load(f)["readings"]
 
 ALIAS = {"Song of Songs": "Song of Solomon", "Song of Songs of Solomon": "Song of Solomon",
-         "Psalm": "Psalms", "Canticles": "Song of Solomon"}
-SLOTS = ["Old Testament", "Epistle", "Gospel"]
-REF = re.compile(r"^(?:(\d)\s+)?([A-Za-z][A-Za-z ]*?)\s+(\d+):(\d+)(?:\s*[-–]\s*(?:(\d+):)?(\d+))?$")
+         "Psalm": "Psalms", "Canticles": "Song of Solomon",
+         "Wisdom": "Wisdom of Solomon", "Ecclesiasticus": "Sirach",
+         "Song of the Three Young Men": "Prayer of Azariah", "Song of the Three": "Prayer of Azariah",
+         "Bel": "Bel and the Dragon", "Greek Esther": "Esther (Greek)",
+         "Additions to Esther": "Esther (Greek)"}
+REQUIRED = ["Old Testament", "New Testament", "Gospel"]
+OPTIONAL = ["Apocrypha"]
+SLOTS = REQUIRED + OPTIONAL + ["Epistle"]
+GOSPELS = {"Matthew", "Mark", "Luke", "John"}
+NT_BOOKS = GOSPELS | {"Acts", "Romans", "1 Corinthians", "2 Corinthians", "Galatians", "Ephesians",
+    "Philippians", "Colossians", "1 Thessalonians", "2 Thessalonians", "1 Timothy", "2 Timothy",
+    "Titus", "Philemon", "Hebrews", "James", "1 Peter", "2 Peter", "1 John", "2 John", "3 John",
+    "Jude", "Revelation"}
+APO_BOOKS = {"1 Esdras", "2 Esdras", "Tobit", "Judith", "Esther (Greek)", "Wisdom of Solomon", "Sirach",
+    "Baruch", "Letter of Jeremiah", "Prayer of Azariah", "Susanna", "Bel and the Dragon",
+    "Prayer of Manasseh", "1 Maccabees", "2 Maccabees", "3 Maccabees", "4 Maccabees", "Psalm 151"}
+LINK_VERSION = "NRSVUE"
+REF = re.compile(r"^(?:(\d)\s+)?([A-Za-z][A-Za-z ]*?(?:\s*\(Greek\))?)\s+(\d+):(\d+)(?:\s*[-–]\s*(?:(\d+):)?(\d+))?$")
 CONT = re.compile(r"^(\d+):(\d+)(?:\s*[-–]\s*(?:(\d+):)?(\d+))?$")
 
 
@@ -81,15 +103,66 @@ def index(bk, ch, v):
     return sum(VC[bk][: ch - 1]) + v
 
 
-def verses(p):
+# Esther (Greek) on BibleGateway uses the Hebrew chapter numbers for the main text, and the
+# additions (chapters 11-16 in the KJV numbering) are shown only when a range crosses the point
+# where they are inserted. Reading order, as displayed:
+_EG_ORDER = None
+
+
+def esther_greek_order():
+    global _EG_ORDER
+    if _EG_ORDER is None:
+        heb = {c: VC["Esther"][c - 1] for c in range(1, 11)}
+        seq = []
+        seq += [(11, v) for v in range(2, 13)] + [(12, v) for v in range(1, 7)]          # Addition A
+        seq += [(1, v) for v in range(1, heb[1] + 1)] + [(2, v) for v in range(1, heb[2] + 1)]
+        seq += [(3, v) for v in range(1, 14)]
+        seq += [(13, v) for v in range(1, 8)]                                           # Addition B
+        seq += [(3, v) for v in range(14, heb[3] + 1)]
+        seq += [(4, v) for v in range(1, heb[4] + 1)]
+        seq += [(13, v) for v in range(8, 19)] + [(14, v) for v in range(1, 20)]         # Addition C
+        seq += [(15, v) for v in range(1, 17)]                                           # Addition D
+        seq += [(5, v) for v in range(1, heb[5] + 1)] + [(6, v) for v in range(1, heb[6] + 1)]
+        seq += [(7, v) for v in range(1, heb[7] + 1)] + [(8, v) for v in range(1, 13)]
+        seq += [(16, v) for v in range(1, 25)]                                           # Addition E
+        seq += [(8, v) for v in range(13, heb[8] + 1)] + [(9, v) for v in range(1, heb[9] + 1)]
+        seq += [(10, v) for v in range(1, 4)]
+        seq += [(10, v) for v in range(4, 14)] + [(11, 1)]                                # Addition F
+        _EG_ORDER = seq
+    return _EG_ORDER
+
+
+def esther_greek_span(p):
+    """Indices (in display order) of the verses BibleGateway shows for an Esther (Greek) range.
+    A range that crosses an insertion point includes the addition placed there."""
     bk, ch, v1, ch2, v2 = p
-    return set(range(index(bk, ch, v1), index(bk, ch2, v2) + 1))
+    order = esther_greek_order()
+    starts = [i for i, cv in enumerate(order) if cv == (ch, v1)]
+    ends = [i for i, cv in enumerate(order) if cv == (ch2, v2)]
+    if not starts or not ends:
+        return None
+    s, e = starts[0], ends[-1]
+    if e < s:
+        return None
+    return set(range(s, e + 1))
+
+
+def verses(p):
+    bk = p[0]
+    if bk == "Esther (Greek)":
+        span = esther_greek_span(p)
+        return span if span is not None else set()
+    return set(range(index(bk, p[1], p[2]), index(bk, p[3], p[4]) + 1))
 
 
 def check_range(p):
     bk, ch, v1, ch2, v2 = p
     if bk not in VC:
         return f"unknown book '{bk}'"
+    if bk == "Esther (Greek)":
+        if esther_greek_span(p) is None:
+            return "verse out of range or end precedes start"
+        return None
     n = VC[bk]
     if not (1 <= ch <= len(n) and 1 <= ch2 <= len(n)):
         return "chapter out of range"
@@ -122,19 +195,29 @@ def main():
             lines = f.read().split("\n")
         found = {}
         rcl_line = None
+        study = None
         link = None
         for i, line in enumerate(lines, 1):
             for slot in SLOTS:
                 if line.startswith(f"**{slot}:**"):
+                    if slot in found:
+                        problems.append(f"{rel}:{i}: duplicate '{slot}' line")
                     found[slot] = (i, line.split(":**", 1)[1].strip())
             if line.startswith("**RCL check:**"):
                 rcl_line = line.split(":**", 1)[1].strip()
+            if line.startswith("**Study angle:**"):
+                study = line.split(":**", 1)[1].strip()
             if line.startswith("**BibleGateway:**"):
                 link = (i, line.split(":**", 1)[1].strip())
+        if "Epistle" in found:
+            problems.append(f"{rel}:{found['Epistle'][0]}: section is labelled 'Epistle'; rename it to 'New Testament'")
+            found.setdefault("New Testament", found["Epistle"])
         listed = []
-        for slot in SLOTS:
+        present = []
+        for slot in REQUIRED + OPTIONAL:
             if slot not in found:
-                problems.append(f"{rel}: missing '{slot}' line")
+                if slot in REQUIRED:
+                    problems.append(f"{rel}: missing '{slot}' line")
                 continue
             ln, text = found[slot]
             ref = text.split(" — ")[0].strip()
@@ -146,12 +229,25 @@ def main():
             if bad:
                 problems.append(f"{rel}:{ln}: {slot}: {ref}: {bad[0]}")
                 continue
-            listed += segs
             books = {p[0] for p in segs}
+            if slot == "New Testament":
+                if books & GOSPELS:
+                    problems.append(f"{rel}:{ln}: New Testament: {ref} is from a Gospel; the Gospel belongs in the Gospel slot")
+                wrong = books - NT_BOOKS
+                if wrong:
+                    problems.append(f"{rel}:{ln}: New Testament: {ref} is not a New Testament book ({', '.join(sorted(wrong))})")
+            elif slot == "Gospel" and not books <= GOSPELS:
+                problems.append(f"{rel}:{ln}: Gospel: {ref} is not from Matthew, Mark, Luke or John")
+            elif slot == "Old Testament" and books & (NT_BOOKS | APO_BOOKS):
+                problems.append(f"{rel}:{ln}: Old Testament: {ref} is not an Old Testament book")
+            elif slot == "Apocrypha" and not books <= APO_BOOKS:
+                problems.append(f"{rel}:{ln}: Apocrypha: {ref} is not an apocryphal/deuterocanonical book")
+            listed += segs
+            present.append(slot)
             total = sum(len(verses(p)) for p in segs)
             if len(segs) > 1:
                 continuous = len(books) == 1 and all(
-                    index(b[0], b[1], b[2]) == index(a[0], a[3], a[4]) + 1
+                    verses(a) and verses(b) and min(verses(b)) == max(verses(a)) + 1
                     for a, b in zip(segs, segs[1:]))
                 if not continuous:
                     problems.append(f"{rel}:{ln}: {slot}: {ref} is not one continuous block")
@@ -161,6 +257,18 @@ def main():
             for p in segs:
                 vs |= verses(p)
             readings.append((rel, slot, ln, ref, segs[0][0], vs))
+            if slot == "Apocrypha":
+                if "Gospel" in found and ln < found["Gospel"][0]:
+                    problems.append(f"{rel}:{ln}: Apocrypha section must come after the Gospel")
+                if rcl_line is not None and ref not in rcl_line:
+                    problems.append(f"{rel}:{ln}: Apocrypha: {ref} is not mentioned on the RCL check line")
+                if study is None or ref.split(" ")[0] not in study and ref not in study:
+                    problems.append(f"{rel}:{ln}: Apocrypha: {ref} is not mentioned in the study angle")
+
+        # order of the required sections
+        order = [found[s][0] for s in REQUIRED if s in found]
+        if order != sorted(order):
+            problems.append(f"{rel}: sections are out of order (expected Old Testament, New Testament, Gospel)")
 
         # link check
         if link is None:
@@ -169,13 +277,17 @@ def main():
             ln, url = link
             if not url.startswith("https://www.biblegateway.com/passage/"):
                 problems.append(f"{rel}:{ln}: BibleGateway link is not an https://www.biblegateway.com/passage/ URL")
-            q = urllib.parse.parse_qs(urllib.parse.urlparse(url).query).get("search", [""])[0]
+            qs = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)
+            ver = qs.get("version", [""])[0]
+            if ver != LINK_VERSION:
+                problems.append(f"{rel}:{ln}: BibleGateway link version is '{ver or 'missing'}', expected {LINK_VERSION}")
+            q = qs.get("search", [""])[0]
             lsegs, err = parse_ref(q) if q else (None, "no search parameter")
             if err:
                 problems.append(f"{rel}:{ln}: BibleGateway link: {err}")
             elif lsegs != listed:
                 problems.append(f"{rel}:{ln}: BibleGateway link passages do not match the listed readings "
-                                 f"(link: {q})")
+                                 f"(link: {q}; readings: {'; '.join(present)})")
 
         # RCL overlap
         flagged = bool(rcl_line and re.search(r"\bOverlap\b", rcl_line))
@@ -186,7 +298,9 @@ def main():
                 continue
             hits = []
             for r in RCL:
-                if r["book"] != bk:
+                if canon(r["book"]) != bk:
+                    continue
+                if bk == "Esther (Greek)":
                     continue
                 ov = vs & set(range(rcl_index(bk, r["start"]), rcl_index(bk, r["end"]) + 1))
                 if ov:
@@ -212,7 +326,8 @@ def main():
     for p in problems:
         print("FAIL ", p)
     weeks = len(files)
-    print(f"Checked {weeks} week files, {len(readings)} readings: "
+    napo = sum(1 for r in readings if r[1] == "Apocrypha")
+    print(f"Checked {weeks} week files, {len(readings)} readings ({napo} Apocrypha): "
           f"{len(problems)} problem(s), {len(notes)} flagged valuable overlap(s).")
     return 1 if problems else 0
 

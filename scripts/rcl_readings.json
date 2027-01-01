@@ -1,5 +1,5 @@
 {
-"source": "Vanderbilt Divinity Library, Sunday/Special Days Citation Index in Canonical Order, Revised Common Lectionary (https://lectionary.library.vanderbilt.edu/sunday-citations/), Years A, B, C, including alternate (semicontinuous/complementary) tracks, optional verses in parentheses, and Holy Week/Easter Vigil readings. Apocryphal readings omitted. start/end are chapter:verse, inclusive.",
+"source": "Vanderbilt Divinity Library, Sunday/Special Days Citation Index in Canonical Order, Revised Common Lectionary (https://lectionary.library.vanderbilt.edu/sunday-citations/), Years A, B, C, including alternate (semicontinuous/complementary) tracks, optional verses in parentheses, and Holy Week/Easter Vigil readings. Includes the apocryphal/deuterocanonical readings (Wisdom of Solomon, Sirach, Baruch) that the index lists. start/end are chapter:verse, inclusive.",
 "readings": [
 {
 "book": "Genesis",
@@ -7893,6 +7893,158 @@
 "days": [
 "A Season after Pentecost",
 "C Easter"
+]
+},
+{
+"book": "Wisdom of Solomon",
+"start": "1:13",
+"end": "1:15",
+"days": [
+"B Proper 8"
+]
+},
+{
+"book": "Wisdom of Solomon",
+"start": "2:23",
+"end": "2:24",
+"days": [
+"B Proper 8"
+]
+},
+{
+"book": "Wisdom of Solomon",
+"start": "1:16",
+"end": "2:1",
+"days": [
+"B Proper 20"
+]
+},
+{
+"book": "Wisdom of Solomon",
+"start": "2:12",
+"end": "2:22",
+"days": [
+"B Proper 20"
+]
+},
+{
+"book": "Wisdom of Solomon",
+"start": "3:1",
+"end": "3:9",
+"days": [
+"B All Saints"
+]
+},
+{
+"book": "Wisdom of Solomon",
+"start": "6:12",
+"end": "6:16",
+"days": [
+"A Proper 27"
+]
+},
+{
+"book": "Wisdom of Solomon",
+"start": "6:17",
+"end": "6:20",
+"days": [
+"A Proper 27"
+]
+},
+{
+"book": "Wisdom of Solomon",
+"start": "7:26",
+"end": "8:1",
+"days": [
+"B Proper 19"
+]
+},
+{
+"book": "Wisdom of Solomon",
+"start": "10:15",
+"end": "10:21",
+"days": [
+"A, B, C Second Sunday after Christmas"
+]
+},
+{
+"book": "Wisdom of Solomon",
+"start": "12:13",
+"end": "12:13",
+"days": [
+"A Proper 11"
+]
+},
+{
+"book": "Wisdom of Solomon",
+"start": "12:16",
+"end": "12:19",
+"days": [
+"A Proper 11"
+]
+},
+{
+"book": "Sirach",
+"start": "10:12",
+"end": "10:18",
+"days": [
+"C Proper 17"
+]
+},
+{
+"book": "Sirach",
+"start": "15:15",
+"end": "15:20",
+"days": [
+"A Epiphany 6"
+]
+},
+{
+"book": "Sirach",
+"start": "24:1",
+"end": "24:12",
+"days": [
+"A, B, C Second Sunday after Christmas"
+]
+},
+{
+"book": "Sirach",
+"start": "27:4",
+"end": "27:7",
+"days": [
+"C Epiphany 8; C Proper 3"
+]
+},
+{
+"book": "Sirach",
+"start": "35:12",
+"end": "35:17",
+"days": [
+"C Proper 25"
+]
+},
+{
+"book": "Baruch",
+"start": "3:9",
+"end": "3:15",
+"days": [
+"A, B, C Easter Vigil"
+]
+},
+{
+"book": "Baruch",
+"start": "3:32",
+"end": "4:4",
+"days": [
+"A, B, C Easter Vigil"
+]
+},
+{
+"book": "Baruch",
+"start": "5:1",
+"end": "5:9",
+"days": [
+"C Advent 2"
 ]
 }
 ]
